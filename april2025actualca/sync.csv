@@ -1,0 +1,93 @@
+rmId,regionalManager,zmId,zonalManager,agencyid,location,months,categoryDescription,debitAmount,debitHours,year,payPeriod,employeeNumber,employeeName
+0,,0,,4,Anaheim,April,Employer FUTA Expense,21.88,0,2025,04/11/2025 00:00:00,7343,CASSANDRA DE ALBA
+0,,0,,4,Anaheim,April,Employer FUTA Expense,22.03,0,2025,04/11/2025 00:00:00,7351,ALEX ASHOURI
+0,,0,,4,Anaheim,April,Employer FUTA Expense,9.86,0,2025,04/25/2025 00:00:00,7343,CASSANDRA DE ALBA
+0,,0,,27,Baldwin Park,April,Employer FUTA Expense,3.75,0,2025,04/11/2025 00:00:00,7299,VANESSA ORTIZ
+0,,0,,27,Baldwin Park,April,Employer FUTA Expense,20.63,0,2025,04/11/2025 00:00:00,7410,RALPH OSORIO
+0,,0,,27,Baldwin Park,April,Employer FUTA Expense,22.96,0,2025,04/25/2025 00:00:00,7410,RALPH OSORIO
+0,,0,,5,Bell,April,Employer FUTA Expense,19.58,0,2025,04/11/2025 00:00:00,6196,AUREA NUNEZ MORENO
+0,,0,,5,Bell,April,Employer FUTA Expense,19.79,0,2025,04/25/2025 00:00:00,6196,AUREA NUNEZ MORENO
+0,,0,,4,Anaheim,April,Employer Medicare Expense,23.79,0,2025,04/11/2025 00:00:00,6079,ELLIOT CARRILLO
+0,,0,,4,Anaheim,April,Employer Medicare Expense,21.15,0,2025,04/11/2025 00:00:00,7343,CASSANDRA DE ALBA
+0,,0,,4,Anaheim,April,Employer Medicare Expense,21.3,0,2025,04/11/2025 00:00:00,7351,ALEX ASHOURI
+0,,0,,4,Anaheim,April,Employer Medicare Expense,25.27,0,2025,04/25/2025 00:00:00,7241,NAYELI LOPEZ
+0,,0,,4,Anaheim,April,Employer Medicare Expense,9.52,0,2025,04/25/2025 00:00:00,7343,CASSANDRA DE ALBA
+0,,0,,27,Baldwin Park,April,Employer Medicare Expense,25.42,0,2025,04/11/2025 00:00:00,6557,EDUARDO MORALES
+0,,0,,27,Baldwin Park,April,Employer Medicare Expense,3.63,0,2025,04/11/2025 00:00:00,7299,VANESSA ORTIZ
+0,,0,,27,Baldwin Park,April,Employer Medicare Expense,19.94,0,2025,04/11/2025 00:00:00,7410,RALPH OSORIO
+0,,0,,27,Baldwin Park,April,Employer Medicare Expense,22.12,0,2025,04/25/2025 00:00:00,6557,EDUARDO MORALES
+0,,0,,27,Baldwin Park,April,Employer Medicare Expense,22.19,0,2025,04/25/2025 00:00:00,7410,RALPH OSORIO
+0,,0,,5,Bell,April,Employer Medicare Expense,104.99,0,2025,04/11/2025 00:00:00,5965,BRYAN CRUZ SANCHEZ
+0,,0,,5,Bell,April,Employer Medicare Expense,56.77,0,2025,04/11/2025 00:00:00,6030,MELISSA AQUINO MEJIA
+0,,0,,5,Bell,April,Employer Medicare Expense,18.93,0,2025,04/11/2025 00:00:00,6196,AUREA NUNEZ MORENO
+0,,0,,5,Bell,April,Employer Medicare Expense,57.85,0,2025,04/11/2025 00:00:00,6907,JONATHAN RODRIGUEZ
+0,,0,,5,Bell,April,Employer Medicare Expense,45.54,0,2025,04/25/2025 00:00:00,5965,BRYAN CRUZ SANCHEZ
+0,,0,,5,Bell,April,Employer Medicare Expense,42.16,0,2025,04/25/2025 00:00:00,6030,MELISSA AQUINO MEJIA
+0,,0,,5,Bell,April,Employer Medicare Expense,19.13,0,2025,04/25/2025 00:00:00,6196,AUREA NUNEZ MORENO
+0,,0,,5,Bell,April,Employer Medicare Expense,38.96,0,2025,04/25/2025 00:00:00,6907,JONATHAN RODRIGUEZ
+0,,0,,4,Anaheim,April,Employer Social Security Expense,101.7,0,2025,04/11/2025 00:00:00,6079,ELLIOT CARRILLO
+0,,0,,4,Anaheim,April,Employer Social Security Expense,90.44,0,2025,04/11/2025 00:00:00,7343,CASSANDRA DE ALBA
+0,,0,,4,Anaheim,April,Employer Social Security Expense,91.07,0,2025,04/11/2025 00:00:00,7351,ALEX ASHOURI
+0,,0,,4,Anaheim,April,Employer Social Security Expense,108.06,0,2025,04/25/2025 00:00:00,7241,NAYELI LOPEZ
+0,,0,,4,Anaheim,April,Employer Social Security Expense,40.73,0,2025,04/25/2025 00:00:00,7343,CASSANDRA DE ALBA
+0,,0,,27,Baldwin Park,April,Employer Social Security Expense,108.67,0,2025,04/11/2025 00:00:00,6557,EDUARDO MORALES
+0,,0,,27,Baldwin Park,April,Employer Social Security Expense,15.5,0,2025,04/11/2025 00:00:00,7299,VANESSA ORTIZ
+0,,0,,27,Baldwin Park,April,Employer Social Security Expense,85.28,0,2025,04/11/2025 00:00:00,7410,RALPH OSORIO
+0,,0,,27,Baldwin Park,April,Employer Social Security Expense,94.61,0,2025,04/25/2025 00:00:00,6557,EDUARDO MORALES
+0,,0,,27,Baldwin Park,April,Employer Social Security Expense,94.89,0,2025,04/25/2025 00:00:00,7410,RALPH OSORIO
+0,,0,,5,Bell,April,Employer Social Security Expense,448.94,0,2025,04/11/2025 00:00:00,5965,BRYAN CRUZ SANCHEZ
+0,,0,,5,Bell,April,Employer Social Security Expense,242.74,0,2025,04/11/2025 00:00:00,6030,MELISSA AQUINO MEJIA
+0,,0,,5,Bell,April,Employer Social Security Expense,80.91,0,2025,04/11/2025 00:00:00,6196,AUREA NUNEZ MORENO
+0,,0,,5,Bell,April,Employer Social Security Expense,247.36,0,2025,04/11/2025 00:00:00,6907,JONATHAN RODRIGUEZ
+0,,0,,5,Bell,April,Employer Social Security Expense,194.71,0,2025,04/25/2025 00:00:00,5965,BRYAN CRUZ SANCHEZ
+0,,0,,5,Bell,April,Employer Social Security Expense,180.3,0,2025,04/25/2025 00:00:00,6030,MELISSA AQUINO MEJIA
+0,,0,,5,Bell,April,Employer Social Security Expense,81.82,0,2025,04/25/2025 00:00:00,6196,AUREA NUNEZ MORENO
+0,,0,,5,Bell,April,Employer Social Security Expense,166.59,0,2025,04/25/2025 00:00:00,6907,JONATHAN RODRIGUEZ
+0,,0,,4,Anaheim,April,Overtime,263.7,8.79,2025,04/11/2025 00:00:00,6079,ELLIOT CARRILLO
+0,,0,,4,Anaheim,April,Overtime,23.49,0.87,2025,04/11/2025 00:00:00,7343,CASSANDRA DE ALBA
+0,,0,,4,Anaheim,April,Overtime,81.27,3.01,2025,04/11/2025 00:00:00,7351,ALEX ASHOURI
+0,,0,,4,Anaheim,April,Overtime,57.9,1.93,2025,04/25/2025 00:00:00,7241,NAYELI LOPEZ
+0,,0,,27,Baldwin Park,April,Overtime,171.3,5.71,2025,04/11/2025 00:00:00,6557,EDUARDO MORALES
+0,,0,,27,Baldwin Park,April,Overtime,14.58,0.54,2025,04/11/2025 00:00:00,7410,RALPH OSORIO
+0,,0,,27,Baldwin Park,April,Overtime,83.1,2.77,2025,04/25/2025 00:00:00,6557,EDUARDO MORALES
+0,,0,,27,Baldwin Park,April,Overtime,113.94,4.22,2025,04/25/2025 00:00:00,7410,RALPH OSORIO
+0,,0,,5,Bell,April,Overtime,507.06,18.78,2025,04/11/2025 00:00:00,5965,BRYAN CRUZ SANCHEZ
+0,,0,,5,Bell,April,Overtime,50.41,1.6,2025,04/11/2025 00:00:00,6030,MELISSA AQUINO MEJIA
+0,,0,,5,Bell,April,Overtime,7.29,0.27,2025,04/11/2025 00:00:00,6907,JONATHAN RODRIGUEZ
+0,,0,,5,Bell,April,Overtime,65.07,2.41,2025,04/25/2025 00:00:00,5965,BRYAN CRUZ SANCHEZ
+0,,0,,5,Bell,April,Overtime,52.62,1.67,2025,04/25/2025 00:00:00,6030,MELISSA AQUINO MEJIA
+0,,0,,5,Bell,April,Overtime,39.96,1.48,2025,04/25/2025 00:00:00,6907,JONATHAN RODRIGUEZ
+0,,0,,4,Anaheim,April,Regular,1373.4,68.67,2025,04/11/2025 00:00:00,6079,ELLIOT CARRILLO
+0,,0,,4,Anaheim,April,Regular,1131.3,62.85,2025,04/11/2025 00:00:00,7343,CASSANDRA DE ALBA
+0,,0,,4,Anaheim,April,Regular,1351.62,75.09,2025,04/11/2025 00:00:00,7351,ALEX ASHOURI
+0,,0,,4,Anaheim,April,Regular,1576.6,78.83,2025,04/25/2025 00:00:00,7241,NAYELI LOPEZ
+0,,0,,4,Anaheim,April,Regular,634.14,35.23,2025,04/25/2025 00:00:00,7343,CASSANDRA DE ALBA
+0,,0,,27,Baldwin Park,April,Regular,1600,80,2025,04/11/2025 00:00:00,6557,EDUARDO MORALES
+0,,0,,27,Baldwin Park,April,Regular,1360.8,75.6,2025,04/11/2025 00:00:00,7410,RALPH OSORIO
+0,,0,,27,Baldwin Park,April,Regular,1541.2,77.06,2025,04/25/2025 00:00:00,6557,EDUARDO MORALES
+0,,0,,27,Baldwin Park,April,Regular,1416.6,78.7,2025,04/25/2025 00:00:00,7410,RALPH OSORIO
+0,,0,,5,Bell,April,Regular,1440,80,2025,04/11/2025 00:00:00,5965,BRYAN CRUZ SANCHEZ
+0,,0,,5,Bell,April,Regular,1571.85,74.85,2025,04/11/2025 00:00:00,6030,MELISSA AQUINO MEJIA
+0,,0,,5,Bell,April,Regular,1305,72.5,2025,04/11/2025 00:00:00,6196,AUREA NUNEZ MORENO
+0,,0,,5,Bell,April,Regular,1297.26,72.07,2025,04/11/2025 00:00:00,6907,JONATHAN RODRIGUEZ
+0,,0,,5,Bell,April,Regular,1407.06,78.17,2025,04/25/2025 00:00:00,5965,BRYAN CRUZ SANCHEZ
+0,,0,,5,Bell,April,Regular,1583.4,75.4,2025,04/25/2025 00:00:00,6030,MELISSA AQUINO MEJIA
+0,,0,,5,Bell,April,Regular,1319.58,73.31,2025,04/25/2025 00:00:00,6196,AUREA NUNEZ MORENO
+0,,0,,5,Bell,April,Regular,1307.7,72.65,2025,04/25/2025 00:00:00,6907,JONATHAN RODRIGUEZ
+0,,0,,4,Anaheim,April,Salary Expense - Commission,301.93,0,2025,04/11/2025 00:00:00,7343,CASSANDRA DE ALBA
+0,,0,,4,Anaheim,April,Salary Expense - Commission,22.79,0,2025,04/25/2025 00:00:00,7343,CASSANDRA DE ALBA
+0,,0,,5,Bell,April,Salary Expense - Commission,4856.06,0,2025,04/11/2025 00:00:00,5965,BRYAN CRUZ SANCHEZ
+0,,0,,5,Bell,April,Salary Expense - Commission,1919.83,0,2025,04/11/2025 00:00:00,6030,MELISSA AQUINO MEJIA
+0,,0,,5,Bell,April,Salary Expense - Commission,2680.17,0,2025,04/11/2025 00:00:00,6907,JONATHAN RODRIGUEZ
+0,,0,,5,Bell,April,Salary Expense - Commission,1689.57,0,2025,04/25/2025 00:00:00,5965,BRYAN CRUZ SANCHEZ
+0,,0,,5,Bell,April,Salary Expense - Commission,443.73,0,2025,04/25/2025 00:00:00,6030,MELISSA AQUINO MEJIA
+0,,0,,5,Bell,April,Salary Expense - Commission,1237.75,0,2025,04/25/2025 00:00:00,6907,JONATHAN RODRIGUEZ
+0,,0,,4,Anaheim,April,Salary Expense - OT Adjustment,1.03,0,2025,04/11/2025 00:00:00,6079,ELLIOT CARRILLO
+0,,0,,4,Anaheim,April,Salary Expense - OT Adjustment,2.06,0,2025,04/11/2025 00:00:00,7343,CASSANDRA DE ALBA
+0,,0,,4,Anaheim,April,Salary Expense - OT Adjustment,0.57,0,2025,04/25/2025 00:00:00,7241,NAYELI LOPEZ
+0,,0,,5,Bell,April,Salary Expense - OT Adjustment,448.01,0,2025,04/11/2025 00:00:00,5965,BRYAN CRUZ SANCHEZ
+0,,0,,5,Bell,April,Salary Expense - OT Adjustment,23.27,0,2025,04/11/2025 00:00:00,6030,MELISSA AQUINO MEJIA
+0,,0,,5,Bell,April,Salary Expense - OT Adjustment,5,0,2025,04/11/2025 00:00:00,6907,JONATHAN RODRIGUEZ
+0,,0,,5,Bell,April,Salary Expense - OT Adjustment,24.96,0,2025,04/25/2025 00:00:00,5965,BRYAN CRUZ SANCHEZ
+0,,0,,5,Bell,April,Salary Expense - OT Adjustment,12.5,0,2025,04/25/2025 00:00:00,6030,MELISSA AQUINO MEJIA
+0,,0,,5,Bell,April,Salary Expense - OT Adjustment,11.58,0,2025,04/25/2025 00:00:00,6907,JONATHAN RODRIGUEZ

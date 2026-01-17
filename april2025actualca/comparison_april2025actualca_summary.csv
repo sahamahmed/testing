@@ -1,0 +1,2 @@
+folder_name,redshift_total_records,sync_total_records,redshift_unique_keys,sync_unique_keys,common_keys,only_in_redshift,only_in_sync,identical_records,different_records,total_discrepancies
+april2025actualca,92,92,92,92,92,0,0,92,0,0

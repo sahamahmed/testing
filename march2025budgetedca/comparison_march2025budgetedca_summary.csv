@@ -1,0 +1,2 @@
+folder_name,redshift_total_records,sync_total_records,redshift_unique_keys,sync_unique_keys,common_keys,only_in_redshift,only_in_sync,identical_records,different_records,total_discrepancies
+march2025budgetedca,88,88,88,88,88,0,0,88,0,0

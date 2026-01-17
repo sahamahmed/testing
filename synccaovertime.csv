@@ -1,0 +1,37 @@
+actYear,agencyID,location,actMonth,sortMonthNum,actnewbusinesscount,debitAmount,debitHours,payrollPerPolicy,overtimeHoursPerPolicy,overtimePerPolicy,transactions
+2025,49,Hanford,October,10,1,41.85,1,0,2,42,0
+2025,43,Escondido,October,10,15,1040.85,38,0,3,69,0
+2025,26,North Hollywood,October,10,27,421.23,14,0,1,16,0
+2025,37,El Cajon,October,10,27,315.09,10,0,0,12,0
+2025,32,Oceanside,October,10,28,1013.01,37,0,1,36,0
+2025,16,Ontario,October,10,35,789.07,26,0,1,23,0
+2025,31,Vista,October,10,35,64.26,2,0,0,2,0
+2025,35,Chula Vista,October,10,35,256.95,9,0,0,7,0
+2025,44,Clairemont Mesa,October,10,38,47.26,1,0,0,1,0
+2025,7,Downey,October,10,40,333.9,11,0,0,8,0
+2025,4,Anaheim,October,10,41,165.09,5,0,0,4,0
+2025,38,Norwalk,October,10,50,532.71,18,0,0,11,0
+2025,11,Huntington Park,October,10,60,136.32,4,0,0,2,0
+2025,15,Moreno Valley,October,10,63,155.54,5,0,0,2,0
+2025,39,Sierra Ave,October,10,64,232.02,7,0,0,4,0
+2025,18,Riverside La Sierra,October,10,66,357.21,11,0,0,5,0
+2025,33,El Monte,October,10,71,1204.83,41,0,1,17,0
+2025,20,Santa Ana,October,10,72,854.19,29,0,0,12,0
+2025,28,West Covina,October,10,73,35.91,1,0,0,0,0
+2025,14,Lynwood,October,10,74,103.29,3,0,0,1,0
+2025,41,San Fernando,October,10,78,280.62,8,0,0,4,0
+2025,9,Fontana,October,10,82,1075.6,39,0,0,13,0
+2025,40,Olympic Blvd,October,10,85,677.25,23,0,0,8,0
+2025,48,Victorville,October,10,85,507.52,14,0,0,6,0
+2025,30,Corona,October,10,86,473.48,16,0,0,6,0
+2025,8,East LA,October,10,89,184.38,5,0,0,2,0
+2025,22,Van Nuys,October,10,97,787.74,26,0,0,8,0
+2025,27,Baldwin Park,October,10,99,554.95,17,0,0,6,0
+2025,21,South LA,October,10,105,1534.32,53,0,1,15,0
+2025,13,Long Beach,October,10,109,500.97,18,0,0,5,0
+2025,5,Bell,October,10,110,1009.41,37,0,0,9,0
+2025,29,Chino,October,10,123,1350.16,48,0,0,11,0
+2025,19,San Bernardino,October,10,134,479.98,15,0,0,4,0
+2025,10,Hawthorne,October,10,157,136.99,5,0,0,1,0
+2025,6,Colton,October,10,163,1065.64,32,0,0,7,0
+2025,17,Pico Rivera,October,10,221,505.13,15,0,0,2,0

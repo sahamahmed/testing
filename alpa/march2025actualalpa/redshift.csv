@@ -1,0 +1,276 @@
+rmId,regionalManager,zmId,zonalManager,agencyid,location,months,categoryDescription,debitAmount,debitHours,year,payPeriod,employeeNumber,employeeName
+0,,0,,26,31st Street,March,Employer Social Security Expense,50.9,0,2025,03/07/2025 00:00:00,7308,EVANGELINA VALDEZ
+0,,0,,31,7th Ave,March,Employer Medicare Expense,6.07,0,2025,03/07/2025 00:00:00,7224,ANA SOLIS
+0,,0,,31,7th Ave,March,Employer Social Security Expense,48.9,0,2025,03/07/2025 00:00:00,6638,PATRICIA CASTILLO
+0,,0,,9,South Cooper,March,Regular,780,40,2025,03/07/2025 00:00:00,5820,GINA GARZA
+0,,0,,26,31st Street,March,Regular,640,40,2025,03/07/2025 00:00:00,7194,RUBY RODRIGUEZ
+0,,0,,2,Airline Road,March,Salary Expense - OT Adjustment,3.98,0,2025,03/07/2025 00:00:00,4955,DAYANA CISNEROS
+0,,0,,31,7th Ave,March,Employer Social Security Expense,64.41,0,2025,03/14/2025 00:00:00,6638,PATRICIA CASTILLO
+0,,0,,2,Airline Road,March,Regular,880,40,2025,03/14/2025 00:00:00,4955,DAYANA CISNEROS
+0,,0,,2,Airline Road,March,Overtime,146.7,6.52,2025,03/14/2025 00:00:00,7028,PATRICIA RAMIREZ PEREZ
+0,,0,,9,South Cooper,March,Salary Expense - Commission,80.81,0,2025,03/14/2025 00:00:00,4892,REYNA HERRERA
+0,,0,,2,Airline Road,March,Employer Social Security Expense,90.82,0,2025,03/21/2025 00:00:00,4955,DAYANA CISNEROS
+0,,0,,2,Airline Road,March,Regular,880,40,2025,03/21/2025 00:00:00,4955,DAYANA CISNEROS
+0,,0,,2,Airline Road,March,Overtime,10.13,0.45,2025,03/21/2025 00:00:00,7028,PATRICIA RAMIREZ PEREZ
+0,,0,,9,South Cooper,March,Salary Expense - OT Adjustment,0.42,0,2025,03/21/2025 00:00:00,4892,REYNA HERRERA
+0,,0,,31,7th Ave,March,Salary Expense - Commission,38.61,0,2025,03/21/2025 00:00:00,6638,PATRICIA CASTILLO
+0,,0,,2,Airline Road,March,Employer Social Security Expense,67.54,0,2025,03/28/2025 00:00:00,4955,DAYANA CISNEROS
+0,,0,,9,South Cooper,March,Employer Medicare Expense,12.64,0,2025,03/28/2025 00:00:00,5820,GINA GARZA
+0,,0,,26,31st Street,March,Employer Medicare Expense,20.11,0,2025,03/28/2025 00:00:00,7194,RUBY RODRIGUEZ
+0,,0,,2,Airline Road,March,Overtime,12.38,0.55,2025,03/28/2025 00:00:00,7028,PATRICIA RAMIREZ PEREZ
+0,,0,,26,31st Street,March,Salary Expense - OT Adjustment,0.46,0,2025,03/28/2025 00:00:00,7308,EVANGELINA VALDEZ
+0,,0,,31,7th Ave,March,Employer Social Security Expense,25.95,0,2025,03/07/2025 00:00:00,7224,ANA SOLIS
+0,,0,,31,7th Ave,March,Regular,740,40,2025,03/07/2025 00:00:00,6638,PATRICIA CASTILLO
+0,,0,,2,Airline Road,March,Overtime,125.73,3.81,2025,03/07/2025 00:00:00,4955,DAYANA CISNEROS
+0,,0,,9,South Cooper,March,Employer Medicare Expense,16.8,0,2025,03/14/2025 00:00:00,5820,GINA GARZA
+0,,0,,26,31st Street,March,Employer Medicare Expense,12.79,0,2025,03/14/2025 00:00:00,7194,RUBY RODRIGUEZ
+0,,0,,31,7th Ave,March,Regular,600,40,2025,03/14/2025 00:00:00,6709,HALEY VELASQUEZ
+0,,0,,2,Airline Road,March,Salary Expense - OT Adjustment,3.52,0,2025,03/14/2025 00:00:00,7028,PATRICIA RAMIREZ PEREZ
+0,,0,,9,South Cooper,March,Employer Medicare Expense,12.52,0,2025,03/21/2025 00:00:00,5820,GINA GARZA
+0,,0,,26,31st Street,March,Employer Social Security Expense,6.37,0,2025,03/21/2025 00:00:00,7349,DEREK HERNANDEZ ADORNO
+0,,0,,31,7th Ave,March,Employer Medicare Expense,10.5,0,2025,03/21/2025 00:00:00,6709,HALEY VELASQUEZ
+0,,0,,26,31st Street,March,Employer - Texas SUTA Expense,1.39,0,2025,03/21/2025 00:00:00,7349,DEREK HERNANDEZ ADORNO
+0,,0,,26,31st Street,March,Salary Expense - OT Adjustment,4.24,0,2025,03/21/2025 00:00:00,7308,EVANGELINA VALDEZ
+0,,0,,31,7th Ave,March,Salary Expense - OT Adjustment,1.29,0,2025,03/21/2025 00:00:00,7224,ANA SOLIS
+0,,0,,2,Airline Road,March,Salary Expense - OT Adjustment,0.18,0,2025,03/28/2025 00:00:00,7028,PATRICIA RAMIREZ PEREZ
+0,,0,,2,Airline Road,March,Employer Social Security Expense,53.54,0,2025,03/07/2025 00:00:00,7028,PATRICIA RAMIREZ PEREZ
+0,,0,,26,31st Street,March,Employer Social Security Expense,64.56,0,2025,03/07/2025 00:00:00,7194,RUBY RODRIGUEZ
+0,,0,,26,31st Street,March,Employer Medicare Expense,11.17,0,2025,03/07/2025 00:00:00,6601,AMBER GILL
+0,,0,,2,Airline Road,March,Employer FUTA Expense,5.18,0,2025,03/07/2025 00:00:00,7028,PATRICIA RAMIREZ PEREZ
+0,,0,,26,31st Street,March,Regular,640,40,2025,03/07/2025 00:00:00,7308,EVANGELINA VALDEZ
+0,,0,,31,7th Ave,March,Regular,401.85,26.79,2025,03/07/2025 00:00:00,7224,ANA SOLIS
+0,,0,,9,South Cooper,March,Salary Expense - Commission,103.99,0,2025,03/07/2025 00:00:00,5820,GINA GARZA
+0,,0,,26,31st Street,March,Salary Expense - Commission,27.97,0,2025,03/07/2025 00:00:00,7308,EVANGELINA VALDEZ
+0,,0,,31,7th Ave,March,Employer Social Security Expense,49.86,0,2025,03/14/2025 00:00:00,6709,HALEY VELASQUEZ
+0,,0,,26,31st Street,March,Regular,140.32,8.77,2025,03/14/2025 00:00:00,6601,AMBER GILL
+0,,0,,31,7th Ave,March,Overtime,9.84,0.41,2025,03/14/2025 00:00:00,7224,ANA SOLIS
+0,,0,,31,7th Ave,March,Salary Expense - Commission,49.2,0,2025,03/14/2025 00:00:00,6638,PATRICIA CASTILLO
+0,,0,,31,7th Ave,March,Salary Expense - Commission,23.33,0,2025,03/21/2025 00:00:00,6709,HALEY VELASQUEZ
+0,,0,,31,7th Ave,March,Employer Social Security Expense,38,0,2025,03/28/2025 00:00:00,6709,HALEY VELASQUEZ
+0,,0,,31,7th Ave,March,Employer Social Security Expense,46.77,0,2025,03/28/2025 00:00:00,6638,PATRICIA CASTILLO
+0,,0,,2,Airline Road,March,Regular,880,40,2025,03/28/2025 00:00:00,4955,DAYANA CISNEROS
+0,,0,,9,South Cooper,March,Employer Medicare Expense,15.05,0,2025,03/07/2025 00:00:00,4892,REYNA HERRERA
+0,,0,,26,31st Street,March,Employer FUTA Expense,6.25,0,2025,03/07/2025 00:00:00,7194,RUBY RODRIGUEZ
+0,,0,,31,7th Ave,March,Regular,600,40,2025,03/07/2025 00:00:00,6709,HALEY VELASQUEZ
+0,,0,,9,South Cooper,March,Overtime,83.36,2.47,2025,03/07/2025 00:00:00,4892,REYNA HERRERA
+0,,0,,26,31st Street,March,Salary Expense - Commission,71.46,0,2025,03/07/2025 00:00:00,7194,RUBY RODRIGUEZ
+0,,0,,2,Airline Road,March,Employer Medicare Expense,6.6,0,2025,03/14/2025 00:00:00,7369,LIZETTE RODRIGUEZ
+0,,0,,9,South Cooper,March,Employer Social Security Expense,61.48,0,2025,03/21/2025 00:00:00,4892,REYNA HERRERA
+0,,0,,31,7th Ave,March,Employer Medicare Expense,14.35,0,2025,03/21/2025 00:00:00,6638,PATRICIA CASTILLO
+0,,0,,31,7th Ave,March,Employer Medicare Expense,10.79,0,2025,03/21/2025 00:00:00,7224,ANA SOLIS
+0,,0,,2,Airline Road,March,Employer Medicare Expense,5.68,0,2025,03/28/2025 00:00:00,7369,LIZETTE RODRIGUEZ
+0,,0,,26,31st Street,March,Overtime,30.24,1.26,2025,03/28/2025 00:00:00,7308,EVANGELINA VALDEZ
+0,,0,,26,31st Street,March,Salary Expense - OT Adjustment,1.51,0,2025,03/28/2025 00:00:00,7194,RUBY RODRIGUEZ
+0,,0,,9,South Cooper,March,Salary Expense - Commission,71.96,0,2025,03/28/2025 00:00:00,4892,REYNA HERRERA
+0,,0,,31,7th Ave,March,Salary Expense - Commission,52.34,0,2025,03/28/2025 00:00:00,6638,PATRICIA CASTILLO
+0,,0,,2,Airline Road,March,Employer Medicare Expense,12.52,0,2025,03/07/2025 00:00:00,7028,PATRICIA RAMIREZ PEREZ
+0,,0,,9,South Cooper,March,Employer Medicare Expense,16.08,0,2025,03/07/2025 00:00:00,5820,GINA GARZA
+0,,0,,26,31st Street,March,Employer Medicare Expense,11.91,0,2025,03/07/2025 00:00:00,7308,EVANGELINA VALDEZ
+0,,0,,26,31st Street,March,Regular,640,40,2025,03/07/2025 00:00:00,6601,AMBER GILL
+0,,0,,9,South Cooper,March,Overtime,216.74,7.41,2025,03/07/2025 00:00:00,5820,GINA GARZA
+0,,0,,2,Airline Road,March,Employer Medicare Expense,24,0,2025,03/14/2025 00:00:00,4955,DAYANA CISNEROS
+0,,0,,26,31st Street,March,Employer Social Security Expense,54.67,0,2025,03/14/2025 00:00:00,7194,RUBY RODRIGUEZ
+0,,0,,31,7th Ave,March,Employer Medicare Expense,15.06,0,2025,03/14/2025 00:00:00,6638,PATRICIA CASTILLO
+0,,0,,2,Airline Road,March,Regular,600,40,2025,03/14/2025 00:00:00,7028,PATRICIA RAMIREZ PEREZ
+0,,0,,26,31st Street,March,Regular,640,40,2025,03/14/2025 00:00:00,7194,RUBY RODRIGUEZ
+0,,0,,9,South Cooper,March,Employer Social Security Expense,53.54,0,2025,03/21/2025 00:00:00,5820,GINA GARZA
+0,,0,,26,31st Street,March,Employer - Texas SUTA Expense,11.76,0,2025,03/21/2025 00:00:00,7308,EVANGELINA VALDEZ
+0,,0,,26,31st Street,March,Employer - Texas SUTA Expense,8.86,0,2025,03/21/2025 00:00:00,7194,RUBY RODRIGUEZ
+0,,0,,31,7th Ave,March,Salary Expense - OT Adjustment,1.93,0,2025,03/21/2025 00:00:00,6709,HALEY VELASQUEZ
+0,,0,,9,South Cooper,March,Salary Expense - Commission,51.57,0,2025,03/21/2025 00:00:00,5820,GINA GARZA
+0,,0,,26,31st Street,March,Salary Expense - Commission,31.47,0,2025,03/21/2025 00:00:00,7194,RUBY RODRIGUEZ
+0,,0,,31,7th Ave,March,Salary Expense - Commission,24.35,0,2025,03/21/2025 00:00:00,7224,ANA SOLIS
+0,,0,,2,Airline Road,March,Employer Social Security Expense,24.29,0,2025,03/28/2025 00:00:00,7369,LIZETTE RODRIGUEZ
+0,,0,,26,31st Street,March,Employer Social Security Expense,43.46,0,2025,03/28/2025 00:00:00,7308,EVANGELINA VALDEZ
+0,,0,,26,31st Street,March,Employer Social Security Expense,85.98,0,2025,03/28/2025 00:00:00,7194,RUBY RODRIGUEZ
+0,,0,,31,7th Ave,March,Employer Social Security Expense,43.36,0,2025,03/28/2025 00:00:00,7224,ANA SOLIS
+0,,0,,26,31st Street,March,Employer FUTA Expense,4.21,0,2025,03/28/2025 00:00:00,7308,EVANGELINA VALDEZ
+0,,0,,2,Airline Road,March,Employer - Texas SUTA Expense,8.62,0,2025,03/28/2025 00:00:00,7028,PATRICIA RAMIREZ PEREZ
+0,,0,,26,31st Street,March,Regular,640,40,2025,03/28/2025 00:00:00,7308,EVANGELINA VALDEZ
+0,,0,,31,7th Ave,March,Salary Expense - OT Adjustment,1.23,0,2025,03/28/2025 00:00:00,6638,PATRICIA CASTILLO
+0,,0,,26,31st Street,March,Employer Social Security Expense,47.77,0,2025,03/07/2025 00:00:00,6601,AMBER GILL
+0,,0,,31,7th Ave,March,Employer Medicare Expense,10.56,0,2025,03/07/2025 00:00:00,6709,HALEY VELASQUEZ
+0,,0,,9,South Cooper,March,Employer - Texas SUTA Expense,4.66,0,2025,03/07/2025 00:00:00,4892,REYNA HERRERA
+0,,0,,2,Airline Road,March,Overtime,218.03,9.69,2025,03/07/2025 00:00:00,7028,PATRICIA RAMIREZ PEREZ
+0,,0,,2,Airline Road,March,Salary Expense - OT Adjustment,4.05,0,2025,03/07/2025 00:00:00,7028,PATRICIA RAMIREZ PEREZ
+0,,0,,9,South Cooper,March,Employer Social Security Expense,71.84,0,2025,03/14/2025 00:00:00,5820,GINA GARZA
+0,,0,,31,7th Ave,March,Employer Social Security Expense,54.17,0,2025,03/14/2025 00:00:00,7224,ANA SOLIS
+0,,0,,26,31st Street,March,Employer FUTA Expense,3.81,0,2025,03/14/2025 00:00:00,7308,EVANGELINA VALDEZ
+0,,0,,9,South Cooper,March,Regular,630.63,32.34,2025,03/14/2025 00:00:00,5820,GINA GARZA
+0,,0,,26,31st Street,March,Regular,606.72,37.92,2025,03/14/2025 00:00:00,7308,EVANGELINA VALDEZ
+0,,0,,26,31st Street,March,Salary Expense - OT Adjustment,3.33,0,2025,03/14/2025 00:00:00,7194,RUBY RODRIGUEZ
+0,,0,,2,Airline Road,March,Salary Expense - Commission,34.47,0,2025,03/14/2025 00:00:00,7028,PATRICIA RAMIREZ PEREZ
+0,,0,,26,31st Street,March,Employer Social Security Expense,54.02,0,2025,03/21/2025 00:00:00,7308,EVANGELINA VALDEZ
+0,,0,,2,Airline Road,March,Salary Expense - OT Adjustment,14.59,0,2025,03/21/2025 00:00:00,4955,DAYANA CISNEROS
+0,,0,,31,7th Ave,March,Overtime,96.02,3.46,2025,03/21/2025 00:00:00,6638,PATRICIA CASTILLO
+0,,0,,26,31st Street,March,Salary Expense - Commission,56.12,0,2025,03/21/2025 00:00:00,7308,EVANGELINA VALDEZ
+0,,0,,31,7th Ave,March,Employer Medicare Expense,10.93,0,2025,03/28/2025 00:00:00,6638,PATRICIA CASTILLO
+0,,0,,9,South Cooper,March,Salary Expense - OT Adjustment,0.27,0,2025,03/28/2025 00:00:00,5820,GINA GARZA
+0,,0,,26,31st Street,March,Salary Expense - Commission,30.39,0,2025,03/28/2025 00:00:00,7308,EVANGELINA VALDEZ
+0,,0,,31,7th Ave,March,Employer Social Security Expense,45.12,0,2025,03/07/2025 00:00:00,6709,HALEY VELASQUEZ
+0,,0,,2,Airline Road,March,Regular,880,40,2025,03/07/2025 00:00:00,4955,DAYANA CISNEROS
+0,,0,,9,South Cooper,March,Salary Expense - OT Adjustment,8.13,0,2025,03/07/2025 00:00:00,5820,GINA GARZA
+0,,0,,26,31st Street,March,Employer Social Security Expense,39.3,0,2025,03/14/2025 00:00:00,7308,EVANGELINA VALDEZ
+0,,0,,31,7th Ave,March,Employer - Texas SUTA Expense,11.8,0,2025,03/14/2025 00:00:00,7224,ANA SOLIS
+0,,0,,31,7th Ave,March,Employer - Texas SUTA Expense,10.86,0,2025,03/14/2025 00:00:00,6709,HALEY VELASQUEZ
+0,,0,,9,South Cooper,March,Salary Expense - Commission,63.11,0,2025,03/14/2025 00:00:00,5820,GINA GARZA
+0,,0,,26,31st Street,March,Salary Expense - Commission,38.63,0,2025,03/14/2025 00:00:00,7194,RUBY RODRIGUEZ
+0,,0,,9,South Cooper,March,Employer Medicare Expense,14.38,0,2025,03/21/2025 00:00:00,4892,REYNA HERRERA
+0,,0,,26,31st Street,March,Employer Social Security Expense,40.72,0,2025,03/21/2025 00:00:00,7194,RUBY RODRIGUEZ
+0,,0,,31,7th Ave,March,Employer Social Security Expense,44.89,0,2025,03/21/2025 00:00:00,6709,HALEY VELASQUEZ
+0,,0,,2,Airline Road,March,Employer FUTA Expense,2.35,0,2025,03/21/2025 00:00:00,7369,LIZETTE RODRIGUEZ
+0,,0,,2,Airline Road,March,Employer - Texas SUTA Expense,8.99,0,2025,03/21/2025 00:00:00,7028,PATRICIA RAMIREZ PEREZ
+0,,0,,2,Airline Road,March,Employer - Texas SUTA Expense,5.29,0,2025,03/21/2025 00:00:00,7369,LIZETTE RODRIGUEZ
+0,,0,,2,Airline Road,March,Regular,391.84,24.49,2025,03/28/2025 00:00:00,7369,LIZETTE RODRIGUEZ
+0,,0,,2,Airline Road,March,Salary Expense - Commission,26.22,0,2025,03/28/2025 00:00:00,7028,PATRICIA RAMIREZ PEREZ
+0,,0,,2,Airline Road,March,Employer Social Security Expense,68.28,0,2025,03/07/2025 00:00:00,4955,DAYANA CISNEROS
+0,,0,,26,31st Street,March,Employer Medicare Expense,15.1,0,2025,03/07/2025 00:00:00,7194,RUBY RODRIGUEZ
+0,,0,,26,31st Street,March,Employer - Texas SUTA Expense,10.49,0,2025,03/07/2025 00:00:00,6601,AMBER GILL
+0,,0,,9,South Cooper,March,Regular,900,40,2025,03/07/2025 00:00:00,4892,REYNA HERRERA
+0,,0,,31,7th Ave,March,Overtime,107.33,4.77,2025,03/07/2025 00:00:00,6709,HALEY VELASQUEZ
+0,,0,,2,Airline Road,March,Employer Social Security Expense,28.2,0,2025,03/14/2025 00:00:00,7369,LIZETTE RODRIGUEZ
+0,,0,,2,Airline Road,March,Employer FUTA Expense,5.46,0,2025,03/14/2025 00:00:00,7028,PATRICIA RAMIREZ PEREZ
+0,,0,,2,Airline Road,March,Overtime,430.98,13.06,2025,03/14/2025 00:00:00,4955,DAYANA CISNEROS
+0,,0,,26,31st Street,March,Employer FUTA Expense,5.22,0,2025,03/21/2025 00:00:00,7308,EVANGELINA VALDEZ
+0,,0,,26,31st Street,March,Employer FUTA Expense,0.4,0,2025,03/21/2025 00:00:00,7194,RUBY RODRIGUEZ
+0,,0,,31,7th Ave,March,Regular,600,40,2025,03/21/2025 00:00:00,6709,HALEY VELASQUEZ
+0,,0,,31,7th Ave,March,Regular,640,40,2025,03/21/2025 00:00:00,7224,ANA SOLIS
+0,,0,,9,South Cooper,March,Overtime,14.85,0.44,2025,03/21/2025 00:00:00,4892,REYNA HERRERA
+0,,0,,31,7th Ave,March,Salary Expense - OT Adjustment,8.97,0,2025,03/21/2025 00:00:00,6638,PATRICIA CASTILLO
+0,,0,,9,South Cooper,March,Salary Expense - Commission,76.35,0,2025,03/21/2025 00:00:00,4892,REYNA HERRERA
+0,,0,,9,South Cooper,March,Employer Medicare Expense,14.06,0,2025,03/28/2025 00:00:00,4892,REYNA HERRERA
+0,,0,,31,7th Ave,March,Employer Medicare Expense,8.88,0,2025,03/28/2025 00:00:00,6709,HALEY VELASQUEZ
+0,,0,,26,31st Street,March,Employer - Texas SUTA Expense,9.46,0,2025,03/28/2025 00:00:00,7308,EVANGELINA VALDEZ
+0,,0,,26,31st Street,March,Salary Expense - Commission,14.58,0,2025,03/28/2025 00:00:00,7194,RUBY RODRIGUEZ
+0,,0,,2,Airline Road,March,Employer Medicare Expense,15.96,0,2025,03/07/2025 00:00:00,4955,DAYANA CISNEROS
+0,,0,,9,South Cooper,March,Salary Expense - Commission,53,0,2025,03/07/2025 00:00:00,4892,REYNA HERRERA
+0,,0,,2,Airline Road,March,Employer Social Security Expense,102.6,0,2025,03/14/2025 00:00:00,4955,DAYANA CISNEROS
+0,,0,,9,South Cooper,March,Employer Medicare Expense,18.03,0,2025,03/14/2025 00:00:00,4892,REYNA HERRERA
+0,,0,,31,7th Ave,March,Employer FUTA Expense,1.42,0,2025,03/14/2025 00:00:00,6709,HALEY VELASQUEZ
+0,,0,,26,31st Street,March,Employer - Texas SUTA Expense,11.91,0,2025,03/14/2025 00:00:00,7194,RUBY RODRIGUEZ
+0,,0,,9,South Cooper,March,Salary Expense - OT Adjustment,1.45,0,2025,03/14/2025 00:00:00,4892,REYNA HERRERA
+0,,0,,9,South Cooper,March,Overtime,33.08,0.98,2025,03/14/2025 00:00:00,4892,REYNA HERRERA
+0,,0,,2,Airline Road,March,Employer FUTA Expense,2.68,0,2025,03/21/2025 00:00:00,7028,PATRICIA RAMIREZ PEREZ
+0,,0,,2,Airline Road,March,Salary Expense - Commission,113.51,0,2025,03/21/2025 00:00:00,4955,DAYANA CISNEROS
+0,,0,,31,7th Ave,March,Salary Expense - Goal Bonus,200,0,2025,03/21/2025 00:00:00,6638,PATRICIA CASTILLO
+0,,0,,26,31st Street,March,Employer Medicare Expense,10.17,0,2025,03/28/2025 00:00:00,7308,EVANGELINA VALDEZ
+0,,0,,31,7th Ave,March,Employer Medicare Expense,10.14,0,2025,03/28/2025 00:00:00,7224,ANA SOLIS
+0,,0,,31,7th Ave,March,Employer FUTA Expense,4.2,0,2025,03/28/2025 00:00:00,7224,ANA SOLIS
+0,,0,,26,31st Street,March,Employer - Texas SUTA Expense,18.72,0,2025,03/28/2025 00:00:00,7194,RUBY RODRIGUEZ
+0,,0,,2,Airline Road,March,Regular,600,40,2025,03/28/2025 00:00:00,7028,PATRICIA RAMIREZ PEREZ
+0,,0,,31,7th Ave,March,Salary Expense - Commission,23.31,0,2025,03/28/2025 00:00:00,6709,HALEY VELASQUEZ
+0,,0,,9,South Cooper,March,Employer - Texas SUTA Expense,2.16,0,2025,03/07/2025 00:00:00,5820,GINA GARZA
+0,,0,,2,Airline Road,March,Regular,600,40,2025,03/07/2025 00:00:00,7028,PATRICIA RAMIREZ PEREZ
+0,,0,,31,7th Ave,March,Salary Expense - OT Adjustment,1.03,0,2025,03/07/2025 00:00:00,6709,HALEY VELASQUEZ
+0,,0,,31,7th Ave,March,Salary Expense - Commission,17.59,0,2025,03/14/2025 00:00:00,7224,ANA SOLIS
+0,,0,,31,7th Ave,March,Employer Social Security Expense,61.34,0,2025,03/21/2025 00:00:00,6638,PATRICIA CASTILLO
+0,,0,,31,7th Ave,March,Employer - Texas SUTA Expense,9.77,0,2025,03/21/2025 00:00:00,6709,HALEY VELASQUEZ
+0,,0,,31,7th Ave,March,Regular,740,40,2025,03/21/2025 00:00:00,6638,PATRICIA CASTILLO
+0,,0,,31,7th Ave,March,Salary Expense - Goal Bonus,50,0,2025,03/21/2025 00:00:00,6709,HALEY VELASQUEZ
+0,,0,,9,South Cooper,March,Employer Social Security Expense,54.02,0,2025,03/28/2025 00:00:00,5820,GINA GARZA
+0,,0,,2,Airline Road,March,Employer - Texas SUTA Expense,5.29,0,2025,03/28/2025 00:00:00,7369,LIZETTE RODRIGUEZ
+0,,0,,9,South Cooper,March,Regular,780,40,2025,03/28/2025 00:00:00,5820,GINA GARZA
+0,,0,,31,7th Ave,March,Regular,589.65,39.31,2025,03/28/2025 00:00:00,6709,HALEY VELASQUEZ
+0,,0,,9,South Cooper,March,Salary Expense - Commission,83.35,0,2025,03/28/2025 00:00:00,5820,GINA GARZA
+0,,0,,31,7th Ave,March,Salary Expense - Commission,27.7,0,2025,03/28/2025 00:00:00,7224,ANA SOLIS
+0,,0,,31,7th Ave,March,Employer Medicare Expense,11.44,0,2025,03/07/2025 00:00:00,6638,PATRICIA CASTILLO
+0,,0,,2,Airline Road,March,Employer - Texas SUTA Expense,11.66,0,2025,03/07/2025 00:00:00,7028,PATRICIA RAMIREZ PEREZ
+0,,0,,2,Airline Road,March,Salary Expense - Commission,91.47,0,2025,03/07/2025 00:00:00,4955,DAYANA CISNEROS
+0,,0,,2,Airline Road,March,Employer Medicare Expense,13.19,0,2025,03/14/2025 00:00:00,7028,PATRICIA RAMIREZ PEREZ
+0,,0,,26,31st Street,March,Employer Medicare Expense,9.19,0,2025,03/14/2025 00:00:00,7308,EVANGELINA VALDEZ
+0,,0,,26,31st Street,March,Employer FUTA Expense,5.29,0,2025,03/14/2025 00:00:00,7194,RUBY RODRIGUEZ
+0,,0,,2,Airline Road,March,Employer - Texas SUTA Expense,6.14,0,2025,03/14/2025 00:00:00,7369,LIZETTE RODRIGUEZ
+0,,0,,2,Airline Road,March,Salary Expense - OT Adjustment,13.78,0,2025,03/14/2025 00:00:00,4955,DAYANA CISNEROS
+0,,0,,31,7th Ave,March,Salary Expense - Commission,28.02,0,2025,03/14/2025 00:00:00,6709,HALEY VELASQUEZ
+0,,0,,2,Airline Road,March,Employer Medicare Expense,9.66,0,2025,03/21/2025 00:00:00,7028,PATRICIA RAMIREZ PEREZ
+0,,0,,31,7th Ave,March,Employer - Texas SUTA Expense,10.04,0,2025,03/21/2025 00:00:00,7224,ANA SOLIS
+0,,0,,9,South Cooper,March,Regular,900,40,2025,03/21/2025 00:00:00,4892,REYNA HERRERA
+0,,0,,26,31st Street,March,Regular,102.75,6.85,2025,03/21/2025 00:00:00,7349,DEREK HERNANDEZ ADORNO
+0,,0,,26,31st Street,March,Overtime,170.88,7.12,2025,03/21/2025 00:00:00,7308,EVANGELINA VALDEZ
+0,,0,,2,Airline Road,March,Employer Medicare Expense,15.8,0,2025,03/28/2025 00:00:00,4955,DAYANA CISNEROS
+0,,0,,2,Airline Road,March,Employer FUTA Expense,2.35,0,2025,03/28/2025 00:00:00,7369,LIZETTE RODRIGUEZ
+0,,0,,31,7th Ave,March,Regular,740,40,2025,03/28/2025 00:00:00,6638,PATRICIA CASTILLO
+0,,0,,2,Airline Road,March,Salary Expense - OT Adjustment,3.7,0,2025,03/28/2025 00:00:00,4955,DAYANA CISNEROS
+0,,0,,9,South Cooper,March,Employer Social Security Expense,64.35,0,2025,03/07/2025 00:00:00,4892,REYNA HERRERA
+0,,0,,26,31st Street,March,Employer FUTA Expense,4.92,0,2025,03/07/2025 00:00:00,7308,EVANGELINA VALDEZ
+0,,0,,26,31st Street,March,Employer - Texas SUTA Expense,11.08,0,2025,03/07/2025 00:00:00,7308,EVANGELINA VALDEZ
+0,,0,,26,31st Street,March,Employer - Texas SUTA Expense,14.06,0,2025,03/07/2025 00:00:00,7194,RUBY RODRIGUEZ
+0,,0,,31,7th Ave,March,Overtime,94.35,3.4,2025,03/07/2025 00:00:00,6638,PATRICIA CASTILLO
+0,,0,,31,7th Ave,March,Salary Expense - OT Adjustment,1.83,0,2025,03/07/2025 00:00:00,6638,PATRICIA CASTILLO
+0,,0,,2,Airline Road,March,Employer Social Security Expense,56.42,0,2025,03/14/2025 00:00:00,7028,PATRICIA RAMIREZ PEREZ
+0,,0,,2,Airline Road,March,Employer FUTA Expense,2.73,0,2025,03/14/2025 00:00:00,7369,LIZETTE RODRIGUEZ
+0,,0,,31,7th Ave,March,Employer FUTA Expense,5.24,0,2025,03/14/2025 00:00:00,7224,ANA SOLIS
+0,,0,,31,7th Ave,March,Employer - Texas SUTA Expense,0.73,0,2025,03/14/2025 00:00:00,6638,PATRICIA CASTILLO
+0,,0,,31,7th Ave,March,Regular,740,40,2025,03/14/2025 00:00:00,6638,PATRICIA CASTILLO
+0,,0,,31,7th Ave,March,Employer Social Security Expense,46.14,0,2025,03/21/2025 00:00:00,7224,ANA SOLIS
+0,,0,,9,South Cooper,March,Regular,655.98,33.64,2025,03/21/2025 00:00:00,5820,GINA GARZA
+0,,0,,2,Airline Road,March,Overtime,456.72,13.84,2025,03/21/2025 00:00:00,4955,DAYANA CISNEROS
+0,,0,,2,Airline Road,March,Salary Expense - Commission,55.21,0,2025,03/21/2025 00:00:00,7028,PATRICIA RAMIREZ PEREZ
+0,,0,,2,Airline Road,March,Employer Social Security Expense,39.61,0,2025,03/28/2025 00:00:00,7028,PATRICIA RAMIREZ PEREZ
+0,,0,,31,7th Ave,March,Employer - Texas SUTA Expense,9.45,0,2025,03/28/2025 00:00:00,7224,ANA SOLIS
+0,,0,,31,7th Ave,March,Employer - Texas SUTA Expense,8.28,0,2025,03/28/2025 00:00:00,6709,HALEY VELASQUEZ
+0,,0,,26,31st Street,March,Regular,720,40,2025,03/28/2025 00:00:00,7194,RUBY RODRIGUEZ
+0,,0,,2,Airline Road,March,Overtime,106.59,3.23,2025,03/28/2025 00:00:00,4955,DAYANA CISNEROS
+0,,0,,31,7th Ave,March,Employer FUTA Expense,4.36,0,2025,03/07/2025 00:00:00,6709,HALEY VELASQUEZ
+0,,0,,31,7th Ave,March,Employer - Texas SUTA Expense,5.65,0,2025,03/07/2025 00:00:00,7224,ANA SOLIS
+0,,0,,9,South Cooper,March,Salary Expense - OT Adjustment,1.54,0,2025,03/07/2025 00:00:00,4892,REYNA HERRERA
+0,,0,,26,31st Street,March,Overtime,320.88,13.37,2025,03/07/2025 00:00:00,7194,RUBY RODRIGUEZ
+0,,0,,26,31st Street,March,Employer Social Security Expense,8.62,0,2025,03/14/2025 00:00:00,6601,AMBER GILL
+0,,0,,26,31st Street,March,Employer - Texas SUTA Expense,1.9,0,2025,03/14/2025 00:00:00,6601,AMBER GILL
+0,,0,,31,7th Ave,March,Overtime,100.46,3.62,2025,03/14/2025 00:00:00,6638,PATRICIA CASTILLO
+0,,0,,31,7th Ave,March,Salary Expense - OT Adjustment,10.69,0,2025,03/14/2025 00:00:00,6638,PATRICIA CASTILLO
+0,,0,,2,Airline Road,March,Employer Social Security Expense,41.27,0,2025,03/21/2025 00:00:00,7028,PATRICIA RAMIREZ PEREZ
+0,,0,,2,Airline Road,March,Employer Medicare Expense,5.68,0,2025,03/21/2025 00:00:00,7369,LIZETTE RODRIGUEZ
+0,,0,,26,31st Street,March,Employer Medicare Expense,12.63,0,2025,03/21/2025 00:00:00,7308,EVANGELINA VALDEZ
+0,,0,,2,Airline Road,March,Salary Expense - OT Adjustment,0.31,0,2025,03/21/2025 00:00:00,7028,PATRICIA RAMIREZ PEREZ
+0,,0,,9,South Cooper,March,Regular,898.2,39.92,2025,03/28/2025 00:00:00,4892,REYNA HERRERA
+0,,0,,31,7th Ave,March,Regular,640,40,2025,03/28/2025 00:00:00,7224,ANA SOLIS
+0,,0,,31,7th Ave,March,Overtime,54.95,1.98,2025,03/28/2025 00:00:00,6638,PATRICIA CASTILLO
+0,,0,,31,7th Ave,March,Employer - Texas SUTA Expense,11.92,0,2025,03/07/2025 00:00:00,6638,PATRICIA CASTILLO
+0,,0,,26,31st Street,March,Salary Expense - OT Adjustment,1.9,0,2025,03/07/2025 00:00:00,7308,EVANGELINA VALDEZ
+0,,0,,2,Airline Road,March,Salary Expense - Commission,41.54,0,2025,03/07/2025 00:00:00,7028,PATRICIA RAMIREZ PEREZ
+0,,0,,31,7th Ave,March,Salary Expense - Commission,19.39,0,2025,03/07/2025 00:00:00,6709,HALEY VELASQUEZ
+0,,0,,26,31st Street,March,Employer Medicare Expense,2.02,0,2025,03/14/2025 00:00:00,6601,AMBER GILL
+0,,0,,31,7th Ave,March,Employer Medicare Expense,11.66,0,2025,03/14/2025 00:00:00,6709,HALEY VELASQUEZ
+0,,0,,2,Airline Road,March,Employer - Texas SUTA Expense,12.28,0,2025,03/14/2025 00:00:00,7028,PATRICIA RAMIREZ PEREZ
+0,,0,,31,7th Ave,March,Overtime,44.33,1.97,2025,03/14/2025 00:00:00,6709,HALEY VELASQUEZ
+0,,0,,2,Airline Road,March,Regular,600,40,2025,03/21/2025 00:00:00,7028,PATRICIA RAMIREZ PEREZ
+0,,0,,26,31st Street,March,Regular,640,40,2025,03/21/2025 00:00:00,7308,EVANGELINA VALDEZ
+0,,0,,31,7th Ave,March,Overtime,48.83,2.17,2025,03/21/2025 00:00:00,6709,HALEY VELASQUEZ
+0,,0,,31,7th Ave,March,Overtime,28.56,1.19,2025,03/21/2025 00:00:00,7224,ANA SOLIS
+0,,0,,31,7th Ave,March,Salary Expense - OT Adjustment,0.44,0,2025,03/28/2025 00:00:00,7224,ANA SOLIS
+0,,0,,9,South Cooper,March,Employer Social Security Expense,68.75,0,2025,03/07/2025 00:00:00,5820,GINA GARZA
+0,,0,,31,7th Ave,March,Employer FUTA Expense,2.51,0,2025,03/07/2025 00:00:00,7224,ANA SOLIS
+0,,0,,26,31st Street,March,Overtime,137.28,5.72,2025,03/07/2025 00:00:00,6601,AMBER GILL
+0,,0,,26,31st Street,March,Overtime,151.2,6.3,2025,03/07/2025 00:00:00,7308,EVANGELINA VALDEZ
+0,,0,,26,31st Street,March,Salary Expense - OT Adjustment,8.95,0,2025,03/07/2025 00:00:00,7194,RUBY RODRIGUEZ
+0,,0,,31,7th Ave,March,Salary Expense - Commission,16.66,0,2025,03/07/2025 00:00:00,7224,ANA SOLIS
+0,,0,,9,South Cooper,March,Employer Social Security Expense,77.11,0,2025,03/14/2025 00:00:00,4892,REYNA HERRERA
+0,,0,,31,7th Ave,March,Employer Medicare Expense,12.67,0,2025,03/14/2025 00:00:00,7224,ANA SOLIS
+0,,0,,26,31st Street,March,Employer - Texas SUTA Expense,8.56,0,2025,03/14/2025 00:00:00,7308,EVANGELINA VALDEZ
+0,,0,,9,South Cooper,March,Regular,900,40,2025,03/14/2025 00:00:00,4892,REYNA HERRERA
+0,,0,,31,7th Ave,March,Regular,640,40,2025,03/14/2025 00:00:00,7224,ANA SOLIS
+0,,0,,2,Airline Road,March,Employer Medicare Expense,21.24,0,2025,03/21/2025 00:00:00,4955,DAYANA CISNEROS
+0,,0,,31,7th Ave,March,Employer FUTA Expense,4.46,0,2025,03/21/2025 00:00:00,7224,ANA SOLIS
+0,,0,,31,7th Ave,March,Salary Expense - Goal Bonus,50,0,2025,03/21/2025 00:00:00,7224,ANA SOLIS
+0,,0,,9,South Cooper,March,Employer Social Security Expense,60.15,0,2025,03/28/2025 00:00:00,4892,REYNA HERRERA
+0,,0,,26,31st Street,March,Overtime,136.62,5.06,2025,03/28/2025 00:00:00,7194,RUBY RODRIGUEZ
+0,,0,,31,7th Ave,March,Overtime,31.2,1.3,2025,03/28/2025 00:00:00,7224,ANA SOLIS
+0,,0,,2,Airline Road,March,Salary Expense - Commission,99.1,0,2025,03/28/2025 00:00:00,4955,DAYANA CISNEROS
+0,,0,,31,7th Ave,March,Employer - Texas SUTA Expense,9.82,0,2025,03/07/2025 00:00:00,6709,HALEY VELASQUEZ
+0,,0,,31,7th Ave,March,Salary Expense - Commission,46.79,0,2025,03/07/2025 00:00:00,6638,PATRICIA CASTILLO
+0,,0,,2,Airline Road,March,Regular,454.88,28.43,2025,03/14/2025 00:00:00,7369,LIZETTE RODRIGUEZ
+0,,0,,9,South Cooper,March,Salary Expense - OT Adjustment,10.71,0,2025,03/14/2025 00:00:00,5820,GINA GARZA
+0,,0,,26,31st Street,March,Overtime,199.92,8.33,2025,03/14/2025 00:00:00,7194,RUBY RODRIGUEZ
+0,,0,,31,7th Ave,March,Salary Expense - OT Adjustment,4.06,0,2025,03/14/2025 00:00:00,6709,HALEY VELASQUEZ
+0,,0,,31,7th Ave,March,Salary Expense - OT Adjustment,3.89,0,2025,03/14/2025 00:00:00,7224,ANA SOLIS
+0,,0,,2,Airline Road,March,Salary Expense - Commission,87.14,0,2025,03/14/2025 00:00:00,4955,DAYANA CISNEROS
+0,,0,,26,31st Street,March,Salary Expense - Commission,27.12,0,2025,03/14/2025 00:00:00,7308,EVANGELINA VALDEZ
+0,,0,,2,Airline Road,March,Employer Social Security Expense,24.31,0,2025,03/21/2025 00:00:00,7369,LIZETTE RODRIGUEZ
+0,,0,,26,31st Street,March,Employer Medicare Expense,1.49,0,2025,03/21/2025 00:00:00,7349,DEREK HERNANDEZ ADORNO
+0,,0,,26,31st Street,March,Employer Medicare Expense,9.52,0,2025,03/21/2025 00:00:00,7194,RUBY RODRIGUEZ
+0,,0,,26,31st Street,March,Employer FUTA Expense,0.62,0,2025,03/21/2025 00:00:00,7349,DEREK HERNANDEZ ADORNO
+0,,0,,2,Airline Road,March,Regular,392,24.5,2025,03/21/2025 00:00:00,7369,LIZETTE RODRIGUEZ
+0,,0,,26,31st Street,March,Regular,625.28,39.08,2025,03/21/2025 00:00:00,7194,RUBY RODRIGUEZ
+0,,0,,2,Airline Road,March,Employer Medicare Expense,9.26,0,2025,03/28/2025 00:00:00,7028,PATRICIA RAMIREZ PEREZ
+0,,0,,9,South Cooper,March,Overtime,7.61,0.26,2025,03/28/2025 00:00:00,5820,GINA GARZA

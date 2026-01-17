@@ -1,0 +1,262 @@
+rmId,regionalManager,zmId,zonalManager,agencyid,location,months,categoryDescription,debitAmount,debitHours,year,payPeriod,employeeNumber,employeeName
+0,,0,,26,31st Street,April,Employer - Texas SUTA Expense,0.32,0,2025,04/04/2025 00:00:00,7194,RUBY RODRIGUEZ
+0,,0,,26,31st Street,April,Employer - Texas SUTA Expense,12.49,0,2025,04/04/2025 00:00:00,7308,EVANGELINA VALDEZ
+0,,0,,26,31st Street,April,Employer - Texas SUTA Expense,0.7,0,2025,04/04/2025 00:00:00,7349,DEREK HERNANDEZ ADORNO
+0,,0,,26,31st Street,April,Employer - Texas SUTA Expense,8.27,0,2025,04/11/2025 00:00:00,7308,EVANGELINA VALDEZ
+0,,0,,26,31st Street,April,Employer - Texas SUTA Expense,9.15,0,2025,04/18/2025 00:00:00,7308,EVANGELINA VALDEZ
+0,,0,,26,31st Street,April,Employer - Texas SUTA Expense,0.69,0,2025,04/18/2025 00:00:00,7349,DEREK HERNANDEZ ADORNO
+0,,0,,26,31st Street,April,Employer - Texas SUTA Expense,7.83,0,2025,04/25/2025 00:00:00,7308,EVANGELINA VALDEZ
+0,,0,,26,31st Street,April,Employer - Texas SUTA Expense,1.75,0,2025,04/25/2025 00:00:00,7349,DEREK HERNANDEZ ADORNO
+0,,0,,31,7th Ave,April,Employer - Texas SUTA Expense,1.28,0,2025,04/04/2025 00:00:00,6709,HALEY VELASQUEZ
+0,,0,,31,7th Ave,April,Employer - Texas SUTA Expense,8.82,0,2025,04/04/2025 00:00:00,7224,ANA SOLIS
+0,,0,,31,7th Ave,April,Employer - Texas SUTA Expense,9.91,0,2025,04/11/2025 00:00:00,7224,ANA SOLIS
+0,,0,,31,7th Ave,April,Employer - Texas SUTA Expense,1.78,0,2025,04/18/2025 00:00:00,7224,ANA SOLIS
+0,,0,,2,Airline Road,April,Employer - Texas SUTA Expense,6.48,0,2025,04/04/2025 00:00:00,7028,PATRICIA RAMIREZ PEREZ
+0,,0,,2,Airline Road,April,Employer - Texas SUTA Expense,9.39,0,2025,04/04/2025 00:00:00,7369,LIZETTE RODRIGUEZ
+0,,0,,2,Airline Road,April,Employer - Texas SUTA Expense,8.67,0,2025,04/04/2025 00:00:00,7422,ANA MONDRAGON
+0,,0,,2,Airline Road,April,Employer - Texas SUTA Expense,7.45,0,2025,04/11/2025 00:00:00,7028,PATRICIA RAMIREZ PEREZ
+0,,0,,2,Airline Road,April,Employer - Texas SUTA Expense,8.76,0,2025,04/11/2025 00:00:00,7369,LIZETTE RODRIGUEZ
+0,,0,,2,Airline Road,April,Employer - Texas SUTA Expense,7.89,0,2025,04/11/2025 00:00:00,7422,ANA MONDRAGON
+0,,0,,2,Airline Road,April,Employer - Texas SUTA Expense,1.48,0,2025,04/18/2025 00:00:00,7028,PATRICIA RAMIREZ PEREZ
+0,,0,,2,Airline Road,April,Employer - Texas SUTA Expense,7.26,0,2025,04/18/2025 00:00:00,7369,LIZETTE RODRIGUEZ
+0,,0,,2,Airline Road,April,Employer - Texas SUTA Expense,10.15,0,2025,04/18/2025 00:00:00,7422,ANA MONDRAGON
+0,,0,,2,Airline Road,April,Employer - Texas SUTA Expense,9.8,0,2025,04/25/2025 00:00:00,7422,ANA MONDRAGON
+0,,0,,26,31st Street,April,Employer FUTA Expense,5.55,0,2025,04/04/2025 00:00:00,7308,EVANGELINA VALDEZ
+0,,0,,26,31st Street,April,Employer FUTA Expense,0.31,0,2025,04/04/2025 00:00:00,7349,DEREK HERNANDEZ ADORNO
+0,,0,,26,31st Street,April,Employer FUTA Expense,3.68,0,2025,04/11/2025 00:00:00,7308,EVANGELINA VALDEZ
+0,,0,,26,31st Street,April,Employer FUTA Expense,4.06,0,2025,04/18/2025 00:00:00,7308,EVANGELINA VALDEZ
+0,,0,,26,31st Street,April,Employer FUTA Expense,0.31,0,2025,04/18/2025 00:00:00,7349,DEREK HERNANDEZ ADORNO
+0,,0,,26,31st Street,April,Employer FUTA Expense,3.48,0,2025,04/25/2025 00:00:00,7308,EVANGELINA VALDEZ
+0,,0,,26,31st Street,April,Employer FUTA Expense,0.78,0,2025,04/25/2025 00:00:00,7349,DEREK HERNANDEZ ADORNO
+0,,0,,31,7th Ave,April,Employer FUTA Expense,1.69,0,2025,04/04/2025 00:00:00,7224,ANA SOLIS
+0,,0,,2,Airline Road,April,Employer FUTA Expense,4.17,0,2025,04/04/2025 00:00:00,7369,LIZETTE RODRIGUEZ
+0,,0,,2,Airline Road,April,Employer FUTA Expense,3.86,0,2025,04/04/2025 00:00:00,7422,ANA MONDRAGON
+0,,0,,2,Airline Road,April,Employer FUTA Expense,3.9,0,2025,04/11/2025 00:00:00,7369,LIZETTE RODRIGUEZ
+0,,0,,2,Airline Road,April,Employer FUTA Expense,3.5,0,2025,04/11/2025 00:00:00,7422,ANA MONDRAGON
+0,,0,,2,Airline Road,April,Employer FUTA Expense,3.22,0,2025,04/18/2025 00:00:00,7369,LIZETTE RODRIGUEZ
+0,,0,,2,Airline Road,April,Employer FUTA Expense,4.51,0,2025,04/18/2025 00:00:00,7422,ANA MONDRAGON
+0,,0,,2,Airline Road,April,Employer FUTA Expense,4.36,0,2025,04/25/2025 00:00:00,7422,ANA MONDRAGON
+0,,0,,26,31st Street,April,Employer Medicare Expense,15.8,0,2025,04/04/2025 00:00:00,7194,RUBY RODRIGUEZ
+0,,0,,26,31st Street,April,Employer Medicare Expense,13.41,0,2025,04/04/2025 00:00:00,7308,EVANGELINA VALDEZ
+0,,0,,26,31st Street,April,Employer Medicare Expense,0.76,0,2025,04/04/2025 00:00:00,7349,DEREK HERNANDEZ ADORNO
+0,,0,,26,31st Street,April,Employer Medicare Expense,11.03,0,2025,04/11/2025 00:00:00,7194,RUBY RODRIGUEZ
+0,,0,,26,31st Street,April,Employer Medicare Expense,8.89,0,2025,04/11/2025 00:00:00,7308,EVANGELINA VALDEZ
+0,,0,,26,31st Street,April,Employer Medicare Expense,10.23,0,2025,04/18/2025 00:00:00,7194,RUBY RODRIGUEZ
+0,,0,,26,31st Street,April,Employer Medicare Expense,9.82,0,2025,04/18/2025 00:00:00,7308,EVANGELINA VALDEZ
+0,,0,,26,31st Street,April,Employer Medicare Expense,0.74,0,2025,04/18/2025 00:00:00,7349,DEREK HERNANDEZ ADORNO
+0,,0,,26,31st Street,April,Employer Medicare Expense,9.24,0,2025,04/25/2025 00:00:00,7194,RUBY RODRIGUEZ
+0,,0,,26,31st Street,April,Employer Medicare Expense,8.42,0,2025,04/25/2025 00:00:00,7308,EVANGELINA VALDEZ
+0,,0,,26,31st Street,April,Employer Medicare Expense,1.88,0,2025,04/25/2025 00:00:00,7349,DEREK HERNANDEZ ADORNO
+0,,0,,31,7th Ave,April,Employer Medicare Expense,10.92,0,2025,04/04/2025 00:00:00,6638,PATRICIA CASTILLO
+0,,0,,31,7th Ave,April,Employer Medicare Expense,8.17,0,2025,04/04/2025 00:00:00,6709,HALEY VELASQUEZ
+0,,0,,31,7th Ave,April,Employer Medicare Expense,9.48,0,2025,04/04/2025 00:00:00,7224,ANA SOLIS
+0,,0,,31,7th Ave,April,Employer Medicare Expense,16.76,0,2025,04/11/2025 00:00:00,6638,PATRICIA CASTILLO
+0,,0,,31,7th Ave,April,Employer Medicare Expense,9.53,0,2025,04/11/2025 00:00:00,6709,HALEY VELASQUEZ
+0,,0,,31,7th Ave,April,Employer Medicare Expense,10.65,0,2025,04/11/2025 00:00:00,7224,ANA SOLIS
+0,,0,,31,7th Ave,April,Employer Medicare Expense,13.12,0,2025,04/18/2025 00:00:00,6638,PATRICIA CASTILLO
+0,,0,,31,7th Ave,April,Employer Medicare Expense,11.23,0,2025,04/18/2025 00:00:00,6709,HALEY VELASQUEZ
+0,,0,,31,7th Ave,April,Employer Medicare Expense,1.91,0,2025,04/18/2025 00:00:00,7224,ANA SOLIS
+0,,0,,31,7th Ave,April,Employer Medicare Expense,11.29,0,2025,04/25/2025 00:00:00,6638,PATRICIA CASTILLO
+0,,0,,31,7th Ave,April,Employer Medicare Expense,9.68,0,2025,04/25/2025 00:00:00,6709,HALEY VELASQUEZ
+0,,0,,2,Airline Road,April,Employer Medicare Expense,14.85,0,2025,04/04/2025 00:00:00,4955,DAYANA CISNEROS
+0,,0,,2,Airline Road,April,Employer Medicare Expense,6.96,0,2025,04/04/2025 00:00:00,7028,PATRICIA RAMIREZ PEREZ
+0,,0,,2,Airline Road,April,Employer Medicare Expense,10.08,0,2025,04/04/2025 00:00:00,7369,LIZETTE RODRIGUEZ
+0,,0,,2,Airline Road,April,Employer Medicare Expense,9.32,0,2025,04/04/2025 00:00:00,7422,ANA MONDRAGON
+0,,0,,2,Airline Road,April,Employer Medicare Expense,14.27,0,2025,04/11/2025 00:00:00,4955,DAYANA CISNEROS
+0,,0,,2,Airline Road,April,Employer Medicare Expense,8,0,2025,04/11/2025 00:00:00,7028,PATRICIA RAMIREZ PEREZ
+0,,0,,2,Airline Road,April,Employer Medicare Expense,9.41,0,2025,04/11/2025 00:00:00,7369,LIZETTE RODRIGUEZ
+0,,0,,2,Airline Road,April,Employer Medicare Expense,8.46,0,2025,04/11/2025 00:00:00,7422,ANA MONDRAGON
+0,,0,,2,Airline Road,April,Employer Medicare Expense,14.95,0,2025,04/18/2025 00:00:00,4955,DAYANA CISNEROS
+0,,0,,2,Airline Road,April,Employer Medicare Expense,9,0,2025,04/18/2025 00:00:00,7028,PATRICIA RAMIREZ PEREZ
+0,,0,,2,Airline Road,April,Employer Medicare Expense,7.8,0,2025,04/18/2025 00:00:00,7369,LIZETTE RODRIGUEZ
+0,,0,,2,Airline Road,April,Employer Medicare Expense,10.91,0,2025,04/18/2025 00:00:00,7422,ANA MONDRAGON
+0,,0,,2,Airline Road,April,Employer Medicare Expense,17.98,0,2025,04/25/2025 00:00:00,4955,DAYANA CISNEROS
+0,,0,,2,Airline Road,April,Employer Medicare Expense,9.06,0,2025,04/25/2025 00:00:00,7028,PATRICIA RAMIREZ PEREZ
+0,,0,,2,Airline Road,April,Employer Medicare Expense,10.52,0,2025,04/25/2025 00:00:00,7422,ANA MONDRAGON
+0,,0,,9,South Cooper,April,Employer Medicare Expense,15.66,0,2025,04/04/2025 00:00:00,4892,REYNA HERRERA
+0,,0,,9,South Cooper,April,Employer Medicare Expense,12.57,0,2025,04/04/2025 00:00:00,5820,GINA GARZA
+0,,0,,9,South Cooper,April,Employer Medicare Expense,16.48,0,2025,04/11/2025 00:00:00,4892,REYNA HERRERA
+0,,0,,9,South Cooper,April,Employer Medicare Expense,13.98,0,2025,04/11/2025 00:00:00,5820,GINA GARZA
+0,,0,,9,South Cooper,April,Employer Medicare Expense,18.07,0,2025,04/18/2025 00:00:00,4892,REYNA HERRERA
+0,,0,,9,South Cooper,April,Employer Medicare Expense,11.62,0,2025,04/18/2025 00:00:00,5820,GINA GARZA
+0,,0,,9,South Cooper,April,Employer Medicare Expense,13.84,0,2025,04/25/2025 00:00:00,4892,REYNA HERRERA
+0,,0,,9,South Cooper,April,Employer Medicare Expense,12.82,0,2025,04/25/2025 00:00:00,5820,GINA GARZA
+0,,0,,26,31st Street,April,Employer Social Security Expense,67.55,0,2025,04/04/2025 00:00:00,7194,RUBY RODRIGUEZ
+0,,0,,26,31st Street,April,Employer Social Security Expense,57.34,0,2025,04/04/2025 00:00:00,7308,EVANGELINA VALDEZ
+0,,0,,26,31st Street,April,Employer Social Security Expense,3.24,0,2025,04/04/2025 00:00:00,7349,DEREK HERNANDEZ ADORNO
+0,,0,,26,31st Street,April,Employer Social Security Expense,47.15,0,2025,04/11/2025 00:00:00,7194,RUBY RODRIGUEZ
+0,,0,,26,31st Street,April,Employer Social Security Expense,38.01,0,2025,04/11/2025 00:00:00,7308,EVANGELINA VALDEZ
+0,,0,,26,31st Street,April,Employer Social Security Expense,43.76,0,2025,04/18/2025 00:00:00,7194,RUBY RODRIGUEZ
+0,,0,,26,31st Street,April,Employer Social Security Expense,42,0,2025,04/18/2025 00:00:00,7308,EVANGELINA VALDEZ
+0,,0,,26,31st Street,April,Employer Social Security Expense,3.18,0,2025,04/18/2025 00:00:00,7349,DEREK HERNANDEZ ADORNO
+0,,0,,26,31st Street,April,Employer Social Security Expense,39.51,0,2025,04/25/2025 00:00:00,7194,RUBY RODRIGUEZ
+0,,0,,26,31st Street,April,Employer Social Security Expense,35.98,0,2025,04/25/2025 00:00:00,7308,EVANGELINA VALDEZ
+0,,0,,26,31st Street,April,Employer Social Security Expense,8.04,0,2025,04/25/2025 00:00:00,7349,DEREK HERNANDEZ ADORNO
+0,,0,,31,7th Ave,April,Employer Social Security Expense,46.66,0,2025,04/04/2025 00:00:00,6638,PATRICIA CASTILLO
+0,,0,,31,7th Ave,April,Employer Social Security Expense,34.92,0,2025,04/04/2025 00:00:00,6709,HALEY VELASQUEZ
+0,,0,,31,7th Ave,April,Employer Social Security Expense,40.53,0,2025,04/04/2025 00:00:00,7224,ANA SOLIS
+0,,0,,31,7th Ave,April,Employer Social Security Expense,71.69,0,2025,04/11/2025 00:00:00,6638,PATRICIA CASTILLO
+0,,0,,31,7th Ave,April,Employer Social Security Expense,40.76,0,2025,04/11/2025 00:00:00,6709,HALEY VELASQUEZ
+0,,0,,31,7th Ave,April,Employer Social Security Expense,45.51,0,2025,04/11/2025 00:00:00,7224,ANA SOLIS
+0,,0,,31,7th Ave,April,Employer Social Security Expense,56.1,0,2025,04/18/2025 00:00:00,6638,PATRICIA CASTILLO
+0,,0,,31,7th Ave,April,Employer Social Security Expense,48.01,0,2025,04/18/2025 00:00:00,6709,HALEY VELASQUEZ
+0,,0,,31,7th Ave,April,Employer Social Security Expense,8.18,0,2025,04/18/2025 00:00:00,7224,ANA SOLIS
+0,,0,,31,7th Ave,April,Employer Social Security Expense,48.27,0,2025,04/25/2025 00:00:00,6638,PATRICIA CASTILLO
+0,,0,,31,7th Ave,April,Employer Social Security Expense,41.39,0,2025,04/25/2025 00:00:00,6709,HALEY VELASQUEZ
+0,,0,,2,Airline Road,April,Employer Social Security Expense,63.52,0,2025,04/04/2025 00:00:00,4955,DAYANA CISNEROS
+0,,0,,2,Airline Road,April,Employer Social Security Expense,29.78,0,2025,04/04/2025 00:00:00,7028,PATRICIA RAMIREZ PEREZ
+0,,0,,2,Airline Road,April,Employer Social Security Expense,43.09,0,2025,04/04/2025 00:00:00,7369,LIZETTE RODRIGUEZ
+0,,0,,2,Airline Road,April,Employer Social Security Expense,39.84,0,2025,04/04/2025 00:00:00,7422,ANA MONDRAGON
+0,,0,,2,Airline Road,April,Employer Social Security Expense,61.02,0,2025,04/11/2025 00:00:00,4955,DAYANA CISNEROS
+0,,0,,2,Airline Road,April,Employer Social Security Expense,34.2,0,2025,04/11/2025 00:00:00,7028,PATRICIA RAMIREZ PEREZ
+0,,0,,2,Airline Road,April,Employer Social Security Expense,40.26,0,2025,04/11/2025 00:00:00,7369,LIZETTE RODRIGUEZ
+0,,0,,2,Airline Road,April,Employer Social Security Expense,36.2,0,2025,04/11/2025 00:00:00,7422,ANA MONDRAGON
+0,,0,,2,Airline Road,April,Employer Social Security Expense,63.9,0,2025,04/18/2025 00:00:00,4955,DAYANA CISNEROS
+0,,0,,2,Airline Road,April,Employer Social Security Expense,38.47,0,2025,04/18/2025 00:00:00,7028,PATRICIA RAMIREZ PEREZ
+0,,0,,2,Airline Road,April,Employer Social Security Expense,33.32,0,2025,04/18/2025 00:00:00,7369,LIZETTE RODRIGUEZ
+0,,0,,2,Airline Road,April,Employer Social Security Expense,46.62,0,2025,04/18/2025 00:00:00,7422,ANA MONDRAGON
+0,,0,,2,Airline Road,April,Employer Social Security Expense,76.89,0,2025,04/25/2025 00:00:00,4955,DAYANA CISNEROS
+0,,0,,2,Airline Road,April,Employer Social Security Expense,38.75,0,2025,04/25/2025 00:00:00,7028,PATRICIA RAMIREZ PEREZ
+0,,0,,2,Airline Road,April,Employer Social Security Expense,45,0,2025,04/25/2025 00:00:00,7422,ANA MONDRAGON
+0,,0,,9,South Cooper,April,Employer Social Security Expense,66.92,0,2025,04/04/2025 00:00:00,4892,REYNA HERRERA
+0,,0,,9,South Cooper,April,Employer Social Security Expense,53.77,0,2025,04/04/2025 00:00:00,5820,GINA GARZA
+0,,0,,9,South Cooper,April,Employer Social Security Expense,70.5,0,2025,04/11/2025 00:00:00,4892,REYNA HERRERA
+0,,0,,9,South Cooper,April,Employer Social Security Expense,59.75,0,2025,04/11/2025 00:00:00,5820,GINA GARZA
+0,,0,,9,South Cooper,April,Employer Social Security Expense,77.24,0,2025,04/18/2025 00:00:00,4892,REYNA HERRERA
+0,,0,,9,South Cooper,April,Employer Social Security Expense,49.69,0,2025,04/18/2025 00:00:00,5820,GINA GARZA
+0,,0,,9,South Cooper,April,Employer Social Security Expense,59.17,0,2025,04/25/2025 00:00:00,4892,REYNA HERRERA
+0,,0,,9,South Cooper,April,Employer Social Security Expense,54.84,0,2025,04/25/2025 00:00:00,5820,GINA GARZA
+0,,0,,26,31st Street,April,Overtime,320.76,11.88,2025,04/04/2025 00:00:00,7194,RUBY RODRIGUEZ
+0,,0,,26,31st Street,April,Overtime,249.6,10.4,2025,04/04/2025 00:00:00,7308,EVANGELINA VALDEZ
+0,,0,,26,31st Street,April,Overtime,23.22,0.86,2025,04/11/2025 00:00:00,7194,RUBY RODRIGUEZ
+0,,0,,26,31st Street,April,Overtime,18.96,0.79,2025,04/18/2025 00:00:00,7308,EVANGELINA VALDEZ
+0,,0,,31,7th Ave,April,Overtime,71.04,2.56,2025,04/04/2025 00:00:00,6638,PATRICIA CASTILLO
+0,,0,,31,7th Ave,April,Overtime,99.9,3.6,2025,04/11/2025 00:00:00,6638,PATRICIA CASTILLO
+0,,0,,31,7th Ave,April,Overtime,26.92,0.97,2025,04/18/2025 00:00:00,6638,PATRICIA CASTILLO
+0,,0,,31,7th Ave,April,Overtime,97.65,4.34,2025,04/18/2025 00:00:00,6709,HALEY VELASQUEZ
+0,,0,,31,7th Ave,April,Overtime,104.9,3.78,2025,04/25/2025 00:00:00,6638,PATRICIA CASTILLO
+0,,0,,31,7th Ave,April,Overtime,50.18,2.23,2025,04/25/2025 00:00:00,6709,HALEY VELASQUEZ
+0,,0,,2,Airline Road,April,Overtime,71.28,2.16,2025,04/04/2025 00:00:00,4955,DAYANA CISNEROS
+0,,0,,2,Airline Road,April,Overtime,27.39,0.83,2025,04/11/2025 00:00:00,4955,DAYANA CISNEROS
+0,,0,,2,Airline Road,April,Overtime,75.9,2.3,2025,04/18/2025 00:00:00,4955,DAYANA CISNEROS
+0,,0,,2,Airline Road,April,Overtime,2.51,0.1,2025,04/18/2025 00:00:00,7422,ANA MONDRAGON
+0,,0,,2,Airline Road,April,Overtime,234.3,7.1,2025,04/25/2025 00:00:00,4955,DAYANA CISNEROS
+0,,0,,9,South Cooper,April,Overtime,15.8,0.54,2025,04/04/2025 00:00:00,5820,GINA GARZA
+0,,0,,9,South Cooper,April,Overtime,41.18,1.22,2025,04/11/2025 00:00:00,4892,REYNA HERRERA
+0,,0,,9,South Cooper,April,Overtime,90.79,2.69,2025,04/18/2025 00:00:00,4892,REYNA HERRERA
+0,,0,,9,South Cooper,April,Overtime,8.44,0.25,2025,04/25/2025 00:00:00,4892,REYNA HERRERA
+0,,0,,9,South Cooper,April,Overtime,47.97,1.64,2025,04/25/2025 00:00:00,5820,GINA GARZA
+0,,0,,26,31st Street,April,Regular,720,40,2025,04/04/2025 00:00:00,7194,RUBY RODRIGUEZ
+0,,0,,26,31st Street,April,Regular,640,40,2025,04/04/2025 00:00:00,7308,EVANGELINA VALDEZ
+0,,0,,26,31st Street,April,Regular,52.2,3.48,2025,04/04/2025 00:00:00,7349,DEREK HERNANDEZ ADORNO
+0,,0,,26,31st Street,April,Regular,720,40,2025,04/11/2025 00:00:00,7194,RUBY RODRIGUEZ
+0,,0,,26,31st Street,April,Regular,587.52,36.72,2025,04/11/2025 00:00:00,7308,EVANGELINA VALDEZ
+0,,0,,26,31st Street,April,Regular,690.48,38.36,2025,04/18/2025 00:00:00,7194,RUBY RODRIGUEZ
+0,,0,,26,31st Street,April,Regular,640,40,2025,04/18/2025 00:00:00,7308,EVANGELINA VALDEZ
+0,,0,,26,31st Street,April,Regular,51.3,3.42,2025,04/18/2025 00:00:00,7349,DEREK HERNANDEZ ADORNO
+0,,0,,26,31st Street,April,Regular,619.92,34.44,2025,04/25/2025 00:00:00,7194,RUBY RODRIGUEZ
+0,,0,,26,31st Street,April,Regular,556.32,34.77,2025,04/25/2025 00:00:00,7308,EVANGELINA VALDEZ
+0,,0,,26,31st Street,April,Regular,129.75,8.65,2025,04/25/2025 00:00:00,7349,DEREK HERNANDEZ ADORNO
+0,,0,,31,7th Ave,April,Regular,740,40,2025,04/04/2025 00:00:00,6638,PATRICIA CASTILLO
+0,,0,,31,7th Ave,April,Regular,554.25,36.95,2025,04/04/2025 00:00:00,6709,HALEY VELASQUEZ
+0,,0,,31,7th Ave,April,Regular,628.64,39.29,2025,04/04/2025 00:00:00,7224,ANA SOLIS
+0,,0,,31,7th Ave,April,Regular,740,40,2025,04/11/2025 00:00:00,6638,PATRICIA CASTILLO
+0,,0,,31,7th Ave,April,Regular,477.3,31.82,2025,04/11/2025 00:00:00,6709,HALEY VELASQUEZ
+0,,0,,31,7th Ave,April,Regular,520,32.5,2025,04/11/2025 00:00:00,7224,ANA SOLIS
+0,,0,,31,7th Ave,April,Regular,740,40,2025,04/18/2025 00:00:00,6638,PATRICIA CASTILLO
+0,,0,,31,7th Ave,April,Regular,600,40,2025,04/18/2025 00:00:00,6709,HALEY VELASQUEZ
+0,,0,,31,7th Ave,April,Regular,132,8.25,2025,04/18/2025 00:00:00,7224,ANA SOLIS
+0,,0,,31,7th Ave,April,Regular,740,40,2025,04/25/2025 00:00:00,6638,PATRICIA CASTILLO
+0,,0,,31,7th Ave,April,Regular,600,40,2025,04/25/2025 00:00:00,6709,HALEY VELASQUEZ
+0,,0,,2,Airline Road,April,Regular,880,40,2025,04/04/2025 00:00:00,4955,DAYANA CISNEROS
+0,,0,,2,Airline Road,April,Regular,470.1,31.34,2025,04/04/2025 00:00:00,7028,PATRICIA RAMIREZ PEREZ
+0,,0,,2,Airline Road,April,Regular,636.32,39.77,2025,04/04/2025 00:00:00,7369,LIZETTE RODRIGUEZ
+0,,0,,2,Airline Road,April,Regular,624.94,37.31,2025,04/04/2025 00:00:00,7422,ANA MONDRAGON
+0,,0,,2,Airline Road,April,Regular,880,40,2025,04/11/2025 00:00:00,4955,DAYANA CISNEROS
+0,,0,,2,Airline Road,April,Regular,542.85,36.19,2025,04/11/2025 00:00:00,7028,PATRICIA RAMIREZ PEREZ
+0,,0,,2,Airline Road,April,Regular,594.56,37.16,2025,04/11/2025 00:00:00,7369,LIZETTE RODRIGUEZ
+0,,0,,2,Airline Road,April,Regular,555.6,33.17,2025,04/11/2025 00:00:00,7422,ANA MONDRAGON
+0,,0,,2,Airline Road,April,Regular,880,40,2025,04/18/2025 00:00:00,4955,DAYANA CISNEROS
+0,,0,,2,Airline Road,April,Regular,599.55,39.97,2025,04/18/2025 00:00:00,7028,PATRICIA RAMIREZ PEREZ
+0,,0,,2,Airline Road,April,Regular,497.6,31.1,2025,04/18/2025 00:00:00,7369,LIZETTE RODRIGUEZ
+0,,0,,2,Airline Road,April,Regular,670,40,2025,04/18/2025 00:00:00,7422,ANA MONDRAGON
+0,,0,,2,Airline Road,April,Regular,880,40,2025,04/25/2025 00:00:00,4955,DAYANA CISNEROS
+0,,0,,2,Airline Road,April,Regular,599.55,39.97,2025,04/25/2025 00:00:00,7028,PATRICIA RAMIREZ PEREZ
+0,,0,,2,Airline Road,April,Regular,667.66,39.86,2025,04/25/2025 00:00:00,7422,ANA MONDRAGON
+0,,0,,9,South Cooper,April,Regular,815.4,36.24,2025,04/04/2025 00:00:00,4892,REYNA HERRERA
+0,,0,,9,South Cooper,April,Regular,780,40,2025,04/04/2025 00:00:00,5820,GINA GARZA
+0,,0,,9,South Cooper,April,Regular,900,40,2025,04/11/2025 00:00:00,4892,REYNA HERRERA
+0,,0,,9,South Cooper,April,Regular,770.64,39.52,2025,04/11/2025 00:00:00,5820,GINA GARZA
+0,,0,,9,South Cooper,April,Regular,900,40,2025,04/18/2025 00:00:00,4892,REYNA HERRERA
+0,,0,,9,South Cooper,April,Regular,660.47,33.87,2025,04/18/2025 00:00:00,5820,GINA GARZA
+0,,0,,9,South Cooper,April,Regular,900,40,2025,04/25/2025 00:00:00,4892,REYNA HERRERA
+0,,0,,9,South Cooper,April,Regular,780,40,2025,04/25/2025 00:00:00,5820,GINA GARZA
+0,,0,,26,31st Street,April,Salary Expense - Commission,49.9,0,2025,04/04/2025 00:00:00,7194,RUBY RODRIGUEZ
+0,,0,,26,31st Street,April,Salary Expense - Commission,31.87,0,2025,04/04/2025 00:00:00,7308,EVANGELINA VALDEZ
+0,,0,,26,31st Street,April,Salary Expense - Commission,23.8,0,2025,04/11/2025 00:00:00,7194,RUBY RODRIGUEZ
+0,,0,,26,31st Street,April,Salary Expense - Commission,25.51,0,2025,04/11/2025 00:00:00,7308,EVANGELINA VALDEZ
+0,,0,,26,31st Street,April,Salary Expense - Commission,22.03,0,2025,04/18/2025 00:00:00,7194,RUBY RODRIGUEZ
+0,,0,,26,31st Street,April,Salary Expense - Commission,18.28,0,2025,04/18/2025 00:00:00,7308,EVANGELINA VALDEZ
+0,,0,,26,31st Street,April,Salary Expense - Commission,24.24,0,2025,04/25/2025 00:00:00,7194,RUBY RODRIGUEZ
+0,,0,,26,31st Street,April,Salary Expense - Commission,24.03,0,2025,04/25/2025 00:00:00,7308,EVANGELINA VALDEZ
+0,,0,,31,7th Ave,April,Salary Expense - Commission,34.81,0,2025,04/04/2025 00:00:00,6638,PATRICIA CASTILLO
+0,,0,,31,7th Ave,April,Salary Expense - Commission,8.89,0,2025,04/04/2025 00:00:00,6709,HALEY VELASQUEZ
+0,,0,,31,7th Ave,April,Salary Expense - Commission,25.18,0,2025,04/04/2025 00:00:00,7224,ANA SOLIS
+0,,0,,31,7th Ave,April,Salary Expense - Commission,34.17,0,2025,04/11/2025 00:00:00,6638,PATRICIA CASTILLO
+0,,0,,31,7th Ave,April,Salary Expense - Commission,10.83,0,2025,04/11/2025 00:00:00,6709,HALEY VELASQUEZ
+0,,0,,31,7th Ave,April,Salary Expense - Commission,18.26,0,2025,04/11/2025 00:00:00,7224,ANA SOLIS
+0,,0,,31,7th Ave,April,Salary Expense - Commission,23.96,0,2025,04/18/2025 00:00:00,6638,PATRICIA CASTILLO
+0,,0,,31,7th Ave,April,Salary Expense - Commission,24.84,0,2025,04/18/2025 00:00:00,6709,HALEY VELASQUEZ
+0,,0,,31,7th Ave,April,Salary Expense - Commission,26.75,0,2025,04/25/2025 00:00:00,6638,PATRICIA CASTILLO
+0,,0,,31,7th Ave,April,Salary Expense - Commission,17.05,0,2025,04/25/2025 00:00:00,6709,HALEY VELASQUEZ
+0,,0,,2,Airline Road,April,Salary Expense - Commission,71.35,0,2025,04/04/2025 00:00:00,4955,DAYANA CISNEROS
+0,,0,,2,Airline Road,April,Salary Expense - Commission,10.26,0,2025,04/04/2025 00:00:00,7028,PATRICIA RAMIREZ PEREZ
+0,,0,,2,Airline Road,April,Salary Expense - Commission,58.67,0,2025,04/04/2025 00:00:00,7369,LIZETTE RODRIGUEZ
+0,,0,,2,Airline Road,April,Salary Expense - Commission,17.61,0,2025,04/04/2025 00:00:00,7422,ANA MONDRAGON
+0,,0,,2,Airline Road,April,Salary Expense - Commission,76.02,0,2025,04/11/2025 00:00:00,4955,DAYANA CISNEROS
+0,,0,,2,Airline Road,April,Salary Expense - Commission,8.78,0,2025,04/11/2025 00:00:00,7028,PATRICIA RAMIREZ PEREZ
+0,,0,,2,Airline Road,April,Salary Expense - Commission,54.78,0,2025,04/11/2025 00:00:00,7369,LIZETTE RODRIGUEZ
+0,,0,,2,Airline Road,April,Salary Expense - Commission,28.31,0,2025,04/11/2025 00:00:00,7422,ANA MONDRAGON
+0,,0,,2,Airline Road,April,Salary Expense - Commission,72.74,0,2025,04/18/2025 00:00:00,4955,DAYANA CISNEROS
+0,,0,,2,Airline Road,April,Salary Expense - Commission,20.94,0,2025,04/18/2025 00:00:00,7028,PATRICIA RAMIREZ PEREZ
+0,,0,,2,Airline Road,April,Salary Expense - Commission,39.82,0,2025,04/18/2025 00:00:00,7369,LIZETTE RODRIGUEZ
+0,,0,,2,Airline Road,April,Salary Expense - Commission,79.35,0,2025,04/18/2025 00:00:00,7422,ANA MONDRAGON
+0,,0,,2,Airline Road,April,Salary Expense - Commission,117.05,0,2025,04/25/2025 00:00:00,4955,DAYANA CISNEROS
+0,,0,,2,Airline Road,April,Salary Expense - Commission,25.49,0,2025,04/25/2025 00:00:00,7028,PATRICIA RAMIREZ PEREZ
+0,,0,,2,Airline Road,April,Salary Expense - Commission,58.11,0,2025,04/25/2025 00:00:00,7422,ANA MONDRAGON
+0,,0,,9,South Cooper,April,Salary Expense - Commission,83.93,0,2025,04/04/2025 00:00:00,4892,REYNA HERRERA
+0,,0,,9,South Cooper,April,Salary Expense - Commission,71.1,0,2025,04/04/2025 00:00:00,5820,GINA GARZA
+0,,0,,9,South Cooper,April,Salary Expense - Commission,69.79,0,2025,04/11/2025 00:00:00,4892,REYNA HERRERA
+0,,0,,9,South Cooper,April,Salary Expense - Commission,75.73,0,2025,04/11/2025 00:00:00,5820,GINA GARZA
+0,,0,,9,South Cooper,April,Salary Expense - Commission,51.08,0,2025,04/18/2025 00:00:00,4892,REYNA HERRERA
+0,,0,,9,South Cooper,April,Salary Expense - Commission,39.42,0,2025,04/18/2025 00:00:00,5820,GINA GARZA
+0,,0,,9,South Cooper,April,Salary Expense - Commission,45.79,0,2025,04/25/2025 00:00:00,4892,REYNA HERRERA
+0,,0,,9,South Cooper,April,Salary Expense - Commission,55.39,0,2025,04/25/2025 00:00:00,5820,GINA GARZA
+0,,0,,31,7th Ave,April,Salary Expense - Goal Bonus,200,0,2025,04/18/2025 00:00:00,6638,PATRICIA CASTILLO
+0,,0,,31,7th Ave,April,Salary Expense - Goal Bonus,50,0,2025,04/18/2025 00:00:00,6709,HALEY VELASQUEZ
+0,,0,,9,South Cooper,April,Salary Expense - Goal Bonus,200,0,2025,04/18/2025 00:00:00,4892,REYNA HERRERA
+0,,0,,9,South Cooper,April,Salary Expense - Goal Bonus,100,0,2025,04/18/2025 00:00:00,5820,GINA GARZA
+0,,0,,26,31st Street,April,Salary Expense - OT Adjustment,5.71,0,2025,04/04/2025 00:00:00,7194,RUBY RODRIGUEZ
+0,,0,,26,31st Street,April,Salary Expense - OT Adjustment,3.29,0,2025,04/04/2025 00:00:00,7308,EVANGELINA VALDEZ
+0,,0,,26,31st Street,April,Salary Expense - OT Adjustment,0.25,0,2025,04/11/2025 00:00:00,7194,RUBY RODRIGUEZ
+0,,0,,26,31st Street,April,Salary Expense - OT Adjustment,0.18,0,2025,04/18/2025 00:00:00,7308,EVANGELINA VALDEZ
+0,,0,,31,7th Ave,April,Salary Expense - OT Adjustment,1.05,0,2025,04/04/2025 00:00:00,6638,PATRICIA CASTILLO
+0,,0,,31,7th Ave,April,Salary Expense - OT Adjustment,15.65,0,2025,04/11/2025 00:00:00,6638,PATRICIA CASTILLO
+0,,0,,31,7th Ave,April,Salary Expense - OT Adjustment,2.16,0,2025,04/11/2025 00:00:00,6709,HALEY VELASQUEZ
+0,,0,,31,7th Ave,April,Salary Expense - OT Adjustment,1.66,0,2025,04/11/2025 00:00:00,7224,ANA SOLIS
+0,,0,,31,7th Ave,April,Salary Expense - OT Adjustment,8.18,0,2025,04/18/2025 00:00:00,6638,PATRICIA CASTILLO
+0,,0,,31,7th Ave,April,Salary Expense - OT Adjustment,1.87,0,2025,04/18/2025 00:00:00,6709,HALEY VELASQUEZ
+0,,0,,31,7th Ave,April,Salary Expense - OT Adjustment,1.15,0,2025,04/25/2025 00:00:00,6638,PATRICIA CASTILLO
+0,,0,,31,7th Ave,April,Salary Expense - OT Adjustment,0.45,0,2025,04/25/2025 00:00:00,6709,HALEY VELASQUEZ
+0,,0,,2,Airline Road,April,Salary Expense - OT Adjustment,1.83,0,2025,04/04/2025 00:00:00,4955,DAYANA CISNEROS
+0,,0,,2,Airline Road,April,Salary Expense - OT Adjustment,0.77,0,2025,04/11/2025 00:00:00,4955,DAYANA CISNEROS
+0,,0,,2,Airline Road,April,Salary Expense - OT Adjustment,1.98,0,2025,04/18/2025 00:00:00,4955,DAYANA CISNEROS
+0,,0,,2,Airline Road,April,Salary Expense - OT Adjustment,0.1,0,2025,04/18/2025 00:00:00,7422,ANA MONDRAGON
+0,,0,,2,Airline Road,April,Salary Expense - OT Adjustment,8.82,0,2025,04/25/2025 00:00:00,4955,DAYANA CISNEROS
+0,,0,,9,South Cooper,April,Salary Expense - OT Adjustment,0.47,0,2025,04/04/2025 00:00:00,5820,GINA GARZA
+0,,0,,9,South Cooper,April,Salary Expense - OT Adjustment,2.43,0,2025,04/11/2025 00:00:00,4892,REYNA HERRERA
+0,,0,,9,South Cooper,April,Salary Expense - OT Adjustment,1.83,0,2025,04/11/2025 00:00:00,5820,GINA GARZA
+0,,0,,9,South Cooper,April,Salary Expense - OT Adjustment,3.88,0,2025,04/18/2025 00:00:00,4892,REYNA HERRERA
+0,,0,,9,South Cooper,April,Salary Expense - OT Adjustment,1.58,0,2025,04/18/2025 00:00:00,5820,GINA GARZA
+0,,0,,9,South Cooper,April,Salary Expense - OT Adjustment,0.14,0,2025,04/25/2025 00:00:00,4892,REYNA HERRERA
+0,,0,,9,South Cooper,April,Salary Expense - OT Adjustment,1.09,0,2025,04/25/2025 00:00:00,5820,GINA GARZA

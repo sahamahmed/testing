@@ -1,0 +1,99 @@
+{
+    "statusCode": 200,
+    "data": {
+        "payrollAndOverTimePerPolicy": [
+            {
+                "actYear": "2025",
+                "agencyID": 27,
+                "location": "Baldwin Park",
+                "actMonth": "April",
+                "sortMonthNum": 4,
+                "actnewbusinesscount": 30,
+                "debitAmount": 382.9200,
+                "debitHours": 13,
+                "payrollPerPolicy": 0,
+                "overtimeHoursPerPolicy": 0,
+                "overtimePerPolicy": 13,
+                "transactions": 0
+            },
+            {
+                "actYear": "2025",
+                "agencyID": 4,
+                "location": "Anaheim",
+                "actMonth": "April",
+                "sortMonthNum": 4,
+                "actnewbusinesscount": 56,
+                "debitAmount": 426.3600,
+                "debitHours": 14,
+                "payrollPerPolicy": 0,
+                "overtimeHoursPerPolicy": 0,
+                "overtimePerPolicy": 8,
+                "transactions": 0
+            },
+            {
+                "actYear": "2025",
+                "agencyID": 5,
+                "location": "Bell",
+                "actMonth": "April",
+                "sortMonthNum": 4,
+                "actnewbusinesscount": 135,
+                "debitAmount": 722.4100,
+                "debitHours": 26,
+                "payrollPerPolicy": 0,
+                "overtimeHoursPerPolicy": 0,
+                "overtimePerPolicy": 5,
+                "transactions": 0
+            }
+        ],
+        "payrollPerPolicyList": [
+            {
+                "actYear": "2025",
+                "agencyID": 4,
+                "location": "Anaheim",
+                "actMonth": "April",
+                "sortMonthNum": 4,
+                "actnewbusinesscount": 56,
+                "debitAmount": 7408.6000,
+                "debitHours": 335,
+                "payrollPerPolicy": 132,
+                "overtimeHoursPerPolicy": 0,
+                "overtimePerPolicy": 0,
+                "transactions": 0
+            },
+            {
+                "actYear": "2025",
+                "agencyID": 5,
+                "location": "Bell",
+                "actMonth": "April",
+                "sortMonthNum": 4,
+                "actnewbusinesscount": 135,
+                "debitAmount": 27373.7600,
+                "debitHours": 625,
+                "payrollPerPolicy": 203,
+                "overtimeHoursPerPolicy": 0,
+                "overtimePerPolicy": 0,
+                "transactions": 0
+            },
+            {
+                "actYear": "2025",
+                "agencyID": 27,
+                "location": "Baldwin Park",
+                "actMonth": "April",
+                "sortMonthNum": 4,
+                "actnewbusinesscount": 30,
+                "debitAmount": 6841.1100,
+                "debitHours": 324,
+                "payrollPerPolicy": 228,
+                "overtimeHoursPerPolicy": 0,
+                "overtimePerPolicy": 0,
+                "transactions": 0
+            }
+        ],
+        "transPerPolicy": [],
+        "overtimePerPolicy": 6.9307239819004524886877828054,
+        "overtimeHoursPerPolicy": 0.2398190045248868778280542986,
+        "payrollPerPolicy": 188.34149321266968325791855204,
+        "payrollPerTransaction": 0
+    },
+    "message": "Record getting successfully"
+}

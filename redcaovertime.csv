@@ -1,0 +1,37 @@
+actYear,agencyID,location,actMonth,sortMonthNum,actnewbusinesscount,debitAmount,debitHours,payrollPerPolicy,overtimeHoursPerPolicy,overtimePerPolicy,transactions
+2025,50017,Pico Rivera,October  ,10,221,505.13,15,0,0,2,0
+2025,50018,Riverside La Sierra,October  ,10,66,357.21,11,0,0,5,0
+2025,50041,San Fernando,October  ,10,78,280.62,8,0,0,4,0
+2025,50005,Bell,October  ,10,110,1009.41,37,0,0,9,0
+2025,50008,East LA,October  ,10,89,184.38,5,0,0,2,0
+2025,50006,Colton,October  ,10,163,1065.64,32,0,0,7,0
+2025,50028,West Covina,October  ,10,73,35.91,1,0,0,0,0
+2025,50029,Chino,October  ,10,123,1350.16,48,0,0,11,0
+2025,50014,Lynwood,October  ,10,74,103.29,3,0,0,1,0
+2025,50022,Van Nuys,October  ,10,97,787.74,26,0,0,8,0
+2025,50015,Moreno Valley,October  ,10,63,155.54,5,0,0,2,0
+2025,50011,Huntington Park,October  ,10,60,136.32,4,0,0,2,0
+2025,50037,El Cajon,October  ,10,27,315.09,10,0,0,12,0
+2025,50039,Sierra Ave,October  ,10,64,232.02,7,0,0,4,0
+2025,50040,Olympic Blvd,October  ,10,85,677.25,23,0,0,8,0
+2025,50049,Hanford,October  ,10,1,41.85,1,0,2,42,0
+2025,50033,El Monte,October  ,10,71,1204.83,41,0,1,17,0
+2025,50013,Long Beach,October  ,10,109,500.97,18,0,0,5,0
+2025,50019,San Bernardino,October  ,10,134,479.98,15,0,0,4,0
+2025,50026,North Hollywood,October  ,10,27,421.23,14,0,1,16,0
+2025,50038,Norwalk,October  ,10,50,532.71,18,0,0,11,0
+2025,50004,Anaheim,October  ,10,41,165.09,5,0,0,4,0
+2025,50030,Corona,October  ,10,86,473.48,16,0,0,6,0
+2025,50031,Vista,October  ,10,35,64.26,2,0,0,2,0
+2025,50044,Clairemont Mesa,October  ,10,38,47.26,1,0,0,1,0
+2025,50009,Fontana,October  ,10,82,1075.6,39,0,0,13,0
+2025,50048,Victorville,October  ,10,85,507.52,14,0,0,6,0
+2025,50016,Ontario,October  ,10,35,789.07,26,0,1,23,0
+2025,50027,Baldwin Park,October  ,10,99,554.95,17,0,0,6,0
+2025,50032,Oceanside,October  ,10,28,1013.01,37,0,1,36,0
+2025,50035,Chula Vista,October  ,10,35,256.95,9,0,0,7,0
+2025,50010,Hawthorne,October  ,10,157,136.99,5,0,0,1,0
+2025,50020,Santa Ana,October  ,10,72,854.19,29,0,0,12,0
+2025,50021,South LA,October  ,10,105,1534.32,53,0,1,15,0
+2025,50043,Escondido,October  ,10,15,1040.85,38,0,3,69,0
+2025,50007,Downey,October  ,10,40,333.9,11,0,0,8,0
